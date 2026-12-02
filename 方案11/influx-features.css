@@ -1,0 +1,354 @@
+/* Influx homepage additions: two Shinta-inspired feature blocks. */
+/* Keep the overlapping pink line behind the preceding mission card. */
+#our-mission {
+  position: relative;
+  z-index: 2;
+}
+
+.influx-story-host {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  flex: none;
+  background: #F5F0FA;
+  clip-path: inset(-600px 0 -600px 0);
+}
+
+.influx-story-host[hidden] {
+  display: none !important;
+}
+
+.influx-feature {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  padding: 120px 20px;
+  background: transparent;
+}
+
+.influx-feature__inner {
+  position: relative;
+  z-index: 2;
+  width: min(100%, 1000px);
+  display: grid;
+  grid-template-columns: 480px 484px;
+  column-gap: 36px;
+  align-items: center;
+  justify-content: center;
+}
+
+.influx-feature__media {
+  position: relative;
+  justify-self: center;
+  z-index: 2;
+}
+
+.influx-feature--ugc .influx-feature__media {
+  width: 360px;
+  aspect-ratio: 9 / 16;
+}
+
+.influx-feature--creator .influx-feature__media {
+  width: 384px;
+  aspect-ratio: 384 / 234.39;
+}
+
+.influx-feature__media video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 24px;
+  object-fit: cover;
+  background: #e9e2f5;
+}
+
+.influx-feature__copy {
+  position: relative;
+  z-index: 2;
+  max-width: 484px;
+}
+
+.influx-feature__title {
+  margin: 0 0 32px;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-size: 56px;
+  font-weight: 500;
+  letter-spacing: -0.05em;
+  line-height: 1;
+  color: #0a0a0a;
+  text-align: left;
+}
+
+.influx-feature__body {
+  margin: 0;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.6;
+  color: #525252;
+}
+
+.influx-feature__stat {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  box-sizing: border-box;
+  border-radius: 16px;
+  color: #171717;
+  overflow: hidden;
+}
+
+.influx-feature__stat strong {
+  display: block;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-size: 40px;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.influx-feature__stat span {
+  display: block;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.influx-feature__stat--pink {
+  left: -70px;
+  bottom: -27px;
+  width: max-content;
+  min-width: 229px;
+  padding: 24px;
+  background: #FFA8F2;
+}
+
+.influx-feature__stat--purple {
+  right: -18px;
+  bottom: -50px;
+  width: 112px;
+  padding: 16px;
+  background: #AA94FF;
+}
+
+.influx-feature__line {
+  position: absolute;
+  z-index: 0;
+  display: block;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.influx-feature__line path {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.influx-feature__line--pink {
+  left: calc(50% - 1072px);
+  top: -127px;
+  width: 1070px;
+  height: 824px;
+}
+
+.influx-feature__line--purple {
+  left: 540px;
+  top: -378px;
+  width: 1560px;
+  height: 1202px;
+}
+
+/* The same scroll progress draws and retracts each line along its path. */
+.influx-story-host.is-motion-ready .influx-feature__line path {
+  stroke-dasharray: var(--line-length);
+  stroke-dashoffset: calc(var(--line-length) * var(--line-hidden-fraction, 1));
+}
+
+@media (min-width: 1100px) {
+  .influx-feature--creator {
+    padding-bottom: 140px;
+  }
+
+  .influx-feature--creator .influx-feature__media {
+    width: 480px;
+  }
+
+  .influx-feature__title {
+    margin-bottom: 36px;
+    font-size: 68px;
+    font-weight: 600;
+    line-height: 1.04;
+  }
+
+  .influx-feature__body {
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 1.42;
+  }
+
+  .influx-feature__stat--pink {
+    left: -62px;
+    bottom: 24px;
+    width: 286px;
+    min-height: 125px;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .influx-feature__stat--purple {
+    right: 16px;
+    bottom: -31px;
+    width: 139px;
+    min-height: 109px;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .influx-feature__stat strong {
+    font-size: 42px;
+    font-weight: 600;
+  }
+
+  .influx-feature__stat span {
+    font-size: 19px;
+    font-weight: 400;
+  }
+}
+
+@media (max-width: 1099px) {
+  .influx-feature {
+    padding: 100px 24px;
+  }
+
+  .influx-feature__inner {
+    width: min(100%, 860px);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 48px;
+  }
+
+  .influx-feature--ugc .influx-feature__media {
+    width: min(288px, 100%);
+  }
+
+  .influx-feature--creator .influx-feature__media {
+    width: min(384px, 100%);
+  }
+
+  .influx-feature__title {
+    font-size: 48px;
+  }
+
+  .influx-feature__line--pink {
+    left: -18vw;
+    top: -10vw;
+    width: 96vw;
+    height: auto;
+    aspect-ratio: 1.3;
+  }
+
+  .influx-feature__line--purple {
+    left: 39vw;
+    top: -22vw;
+    width: 109vw;
+    height: auto;
+    aspect-ratio: 1.3;
+  }
+}
+
+@media (max-width: 809px) {
+  .influx-feature {
+    padding: 80px 20px;
+  }
+
+  .influx-feature__inner {
+    width: min(100%, 350px);
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .influx-feature--ugc .influx-feature__media {
+    width: 216px;
+  }
+
+  .influx-feature--creator .influx-feature__media {
+    width: 100%;
+  }
+
+  .influx-feature__copy {
+    width: 100%;
+    max-width: none;
+  }
+
+  .influx-feature__title {
+    margin-bottom: 24px;
+    font-size: 38px;
+  }
+
+  .influx-feature__body {
+    font-size: 16px;
+  }
+
+  .influx-feature__stat--pink {
+    left: -30px;
+    bottom: -25px;
+    width: max-content;
+    min-width: 190px;
+    padding: 16px;
+  }
+
+  .influx-feature__stat--purple {
+    right: 10px;
+    bottom: -36px;
+    width: 108px;
+  }
+
+  .influx-feature__stat strong {
+    font-size: 32px;
+  }
+
+  .influx-feature__stat span {
+    font-size: 14px;
+  }
+
+  .influx-feature__line--pink {
+    left: -69px;
+    top: -46px;
+    width: 375px;
+  }
+
+  .influx-feature__line--purple {
+    left: 158px;
+    top: -25px;
+    width: 424px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .influx-story-host.is-motion-ready .influx-feature__line path {
+    stroke-dasharray: none;
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Fit the five-character metric inside the existing creator badge. */
+.influx-feature__stat--purple {
+  padding-inline: 12px;
+}
+
+.influx-feature__stat--purple strong {
+  font-size: 22px;
+  white-space: nowrap;
+}
+
+@media (min-width: 1100px) {
+  .influx-feature__stat--purple strong {
+    font-size: 30px;
+  }
+}

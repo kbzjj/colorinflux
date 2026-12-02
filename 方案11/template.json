@@ -1,0 +1,20 @@
+{
+  "name": "Influx",
+  "description": "基于 Rankup 模板的 Influx AI 官网基线，包含紫色点缀、短视频轮播、客户案例、FAQ 和博客页面。",
+  "category": "营销机构",
+  "stack": "Framer",
+  "sourceUrl": "https://rankup-content-agency.framer.website/",
+  "entry": "index.html",
+  "cover": "qa/local-home.png",
+  "guide": "STUDY_GUIDE.md",
+  "tags": [
+    "短视频轮播",
+    "滚动动效",
+    "案例展示",
+    "FAQ",
+    "博客"
+  ],
+  "pageCount": 7,
+  "status": "已收录 · 7 页本地预览",
+  "order": 103
+}

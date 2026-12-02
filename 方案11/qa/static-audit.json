@@ -1,0 +1,257 @@
+{
+  "local_files_checked": 179,
+  "manifest_assets_checked": 212,
+  "missing": [],
+  "hash_mismatches": [],
+  "external": [
+    {
+      "source": "blogs/how-smart-agencies-turn-traffic-into-revenue/index.html",
+      "kind": "navigation",
+      "url": "https://x.com"
+    },
+    {
+      "source": "blogs/how-smart-agencies-turn-traffic-into-revenue/index.html",
+      "kind": "navigation",
+      "url": "https://instagram.com"
+    },
+    {
+      "source": "blogs/how-smart-agencies-turn-traffic-into-revenue/index.html",
+      "kind": "navigation",
+      "url": "https://facebook.com"
+    },
+    {
+      "source": "blogs/how-smart-agencies-turn-traffic-into-revenue/index.html",
+      "kind": "navigation",
+      "url": "https://rankup-content-agency.framer.website/404"
+    },
+    {
+      "source": "blogs/how-smart-agencies-turn-traffic-into-revenue/index.html",
+      "kind": "navigation",
+      "url": "https://www.linkedin.com/in/nadimuiux/"
+    },
+    {
+      "source": "blogs/how-smart-agencies-turn-traffic-into-revenue/index.html",
+      "kind": "navigation",
+      "url": "https://buy.polar.sh/polar_cl_Rgc6FKEh0Ni0LfQSYc6ghIoYkGUqjEeIhqIUD3yhogY"
+    },
+    {
+      "source": "blogs/how-smart-agencies-turn-traffic-into-revenue/index.html",
+      "kind": "navigation",
+      "url": "https://www.framer.com"
+    },
+    {
+      "source": "blogs/index.html",
+      "kind": "navigation",
+      "url": "https://x.com"
+    },
+    {
+      "source": "blogs/index.html",
+      "kind": "navigation",
+      "url": "https://instagram.com"
+    },
+    {
+      "source": "blogs/index.html",
+      "kind": "navigation",
+      "url": "https://facebook.com"
+    },
+    {
+      "source": "blogs/index.html",
+      "kind": "navigation",
+      "url": "https://rankup-content-agency.framer.website/404"
+    },
+    {
+      "source": "blogs/index.html",
+      "kind": "navigation",
+      "url": "https://www.linkedin.com/in/nadimuiux/"
+    },
+    {
+      "source": "blogs/index.html",
+      "kind": "navigation",
+      "url": "https://buy.polar.sh/polar_cl_Rgc6FKEh0Ni0LfQSYc6ghIoYkGUqjEeIhqIUD3yhogY"
+    },
+    {
+      "source": "blogs/index.html",
+      "kind": "navigation",
+      "url": "https://www.framer.com"
+    },
+    {
+      "source": "blogs/the-modern-marketing-stack-every-agency-needs/index.html",
+      "kind": "navigation",
+      "url": "https://x.com"
+    },
+    {
+      "source": "blogs/the-modern-marketing-stack-every-agency-needs/index.html",
+      "kind": "navigation",
+      "url": "https://instagram.com"
+    },
+    {
+      "source": "blogs/the-modern-marketing-stack-every-agency-needs/index.html",
+      "kind": "navigation",
+      "url": "https://facebook.com"
+    },
+    {
+      "source": "blogs/the-modern-marketing-stack-every-agency-needs/index.html",
+      "kind": "navigation",
+      "url": "https://rankup-content-agency.framer.website/404"
+    },
+    {
+      "source": "blogs/the-modern-marketing-stack-every-agency-needs/index.html",
+      "kind": "navigation",
+      "url": "https://www.linkedin.com/in/nadimuiux/"
+    },
+    {
+      "source": "blogs/the-modern-marketing-stack-every-agency-needs/index.html",
+      "kind": "navigation",
+      "url": "https://buy.polar.sh/polar_cl_Rgc6FKEh0Ni0LfQSYc6ghIoYkGUqjEeIhqIUD3yhogY"
+    },
+    {
+      "source": "blogs/the-modern-marketing-stack-every-agency-needs/index.html",
+      "kind": "navigation",
+      "url": "https://www.framer.com"
+    },
+    {
+      "source": "blogs/why-most-campaigns-fail-(and-how-to-fix-them)/index.html",
+      "kind": "navigation",
+      "url": "https://x.com"
+    },
+    {
+      "source": "blogs/why-most-campaigns-fail-(and-how-to-fix-them)/index.html",
+      "kind": "navigation",
+      "url": "https://instagram.com"
+    },
+    {
+      "source": "blogs/why-most-campaigns-fail-(and-how-to-fix-them)/index.html",
+      "kind": "navigation",
+      "url": "https://facebook.com"
+    },
+    {
+      "source": "blogs/why-most-campaigns-fail-(and-how-to-fix-them)/index.html",
+      "kind": "navigation",
+      "url": "https://rankup-content-agency.framer.website/404"
+    },
+    {
+      "source": "blogs/why-most-campaigns-fail-(and-how-to-fix-them)/index.html",
+      "kind": "navigation",
+      "url": "https://www.linkedin.com/in/nadimuiux/"
+    },
+    {
+      "source": "blogs/why-most-campaigns-fail-(and-how-to-fix-them)/index.html",
+      "kind": "navigation",
+      "url": "https://buy.polar.sh/polar_cl_Rgc6FKEh0Ni0LfQSYc6ghIoYkGUqjEeIhqIUD3yhogY"
+    },
+    {
+      "source": "blogs/why-most-campaigns-fail-(and-how-to-fix-them)/index.html",
+      "kind": "navigation",
+      "url": "https://www.framer.com"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://x.com"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://instagram.com"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://facebook.com"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://rankup-content-agency.framer.website/404"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://www.linkedin.com/in/nadimuiux/"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://buy.polar.sh/polar_cl_Rgc6FKEh0Ni0LfQSYc6ghIoYkGUqjEeIhqIUD3yhogY"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://www.framer.com"
+    },
+    {
+      "source": "terms-policy/privacy-policy/index.html",
+      "kind": "navigation",
+      "url": "https://x.com"
+    },
+    {
+      "source": "terms-policy/privacy-policy/index.html",
+      "kind": "navigation",
+      "url": "https://instagram.com"
+    },
+    {
+      "source": "terms-policy/privacy-policy/index.html",
+      "kind": "navigation",
+      "url": "https://facebook.com"
+    },
+    {
+      "source": "terms-policy/privacy-policy/index.html",
+      "kind": "navigation",
+      "url": "https://rankup-content-agency.framer.website/404"
+    },
+    {
+      "source": "terms-policy/privacy-policy/index.html",
+      "kind": "navigation",
+      "url": "https://www.linkedin.com/in/nadimuiux/"
+    },
+    {
+      "source": "terms-policy/privacy-policy/index.html",
+      "kind": "navigation",
+      "url": "https://buy.polar.sh/polar_cl_Rgc6FKEh0Ni0LfQSYc6ghIoYkGUqjEeIhqIUD3yhogY"
+    },
+    {
+      "source": "terms-policy/privacy-policy/index.html",
+      "kind": "navigation",
+      "url": "https://www.framer.com"
+    },
+    {
+      "source": "terms-policy/terms-and-conditions/index.html",
+      "kind": "navigation",
+      "url": "https://x.com"
+    },
+    {
+      "source": "terms-policy/terms-and-conditions/index.html",
+      "kind": "navigation",
+      "url": "https://instagram.com"
+    },
+    {
+      "source": "terms-policy/terms-and-conditions/index.html",
+      "kind": "navigation",
+      "url": "https://facebook.com"
+    },
+    {
+      "source": "terms-policy/terms-and-conditions/index.html",
+      "kind": "navigation",
+      "url": "https://rankup-content-agency.framer.website/404"
+    },
+    {
+      "source": "terms-policy/terms-and-conditions/index.html",
+      "kind": "navigation",
+      "url": "https://www.linkedin.com/in/nadimuiux/"
+    },
+    {
+      "source": "terms-policy/terms-and-conditions/index.html",
+      "kind": "navigation",
+      "url": "https://buy.polar.sh/polar_cl_Rgc6FKEh0Ni0LfQSYc6ghIoYkGUqjEeIhqIUD3yhogY"
+    },
+    {
+      "source": "terms-policy/terms-and-conditions/index.html",
+      "kind": "navigation",
+      "url": "https://www.framer.com"
+    }
+  ],
+  "runtime_routes": [],
+  "download_failures": {},
+  "runtime_review": [],
+  "note": "Static checks only. External embeds, JS modules, API calls and visual/motion fidelity require browser verification."
+}

@@ -1,0 +1,24 @@
+{
+  "task_mode": "template",
+  "output_root": ".",
+  "source_url": "https://rankup-content-agency.framer.website/",
+  "template_source": "https://rankup-content-agency.framer.website/",
+  "confirmed_scope": "仅站点地图中的 7 页，含完整滚动内容和前端交互动效。站点地图以外的 404 及第三方入口保留跳转。",
+  "included_pages": [
+    "https://rankup-content-agency.framer.website/",
+    "https://rankup-content-agency.framer.website/blogs",
+    "https://rankup-content-agency.framer.website/terms-policy/terms-and-conditions",
+    "https://rankup-content-agency.framer.website/terms-policy/privacy-policy",
+    "https://rankup-content-agency.framer.website/blogs/why-most-campaigns-fail-(and-how-to-fix-them)",
+    "https://rankup-content-agency.framer.website/blogs/the-modern-marketing-stack-every-agency-needs",
+    "https://rankup-content-agency.framer.website/blogs/how-smart-agencies-turn-traffic-into-revenue"
+  ],
+  "excluded": [
+    "原站 404 页面",
+    "外部网站"
+  ],
+  "confirmed_on": "2026-11-17",
+  "copied_from": "/Users/gztd-03-02687/周嘉骏的项目/website-template-library/rankup",
+  "copied_on": "2026-12-01",
+  "portable_copy": true
+}

@@ -1,0 +1,12 @@
+{
+  "task_mode": "project",
+  "project_root": ".",
+  "output_root": "方案13（换色）",
+  "source_url": "https://influxcreator.com/",
+  "template_source": "https://influxcreator.com/",
+  "reference_level": "strong",
+  "confirmed_scope": "复制现行官网英文首页供同事本地浏览，保留线上配色",
+  "included_pages": ["/"],
+  "preview": "index.html",
+  "excluded": ["其他页面的本地副本", "真实表单提交", "访问统计"]
+}

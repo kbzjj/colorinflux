@@ -1,0 +1,319 @@
+/* Influx homepage hero: Figma node 567:11816, colors from the Figma design. */
+.influx-hero-ready section[data-framer-name="Hero"] {
+  display: none !important;
+}
+
+.influx-hero {
+  position: relative;
+  width: 100%;
+  flex: none;
+  overflow: hidden;
+  background: linear-gradient(180deg, #D6BDEF 0%, #F5F0FA 100%);
+}
+
+.influx-hero[hidden] {
+  display: none !important;
+}
+
+.influx-hero__canvas {
+  position: relative;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  aspect-ratio: 1440 / 865;
+  overflow: hidden;
+  isolation: isolate;
+  background: linear-gradient(180deg, #D6BDEF 0%, #F5F0FA 100%);
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  color: #1D2129;
+}
+
+.influx-hero__wordmark {
+  position: absolute;
+  z-index: 1;
+  top: 14.68%;
+  left: 50%;
+  width: 101.6%;
+  transform: translateX(-50%);
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-size: clamp(180px, 27.7778vw, 400px);
+  font-weight: 900;
+  line-height: 1.21;
+  letter-spacing: 0;
+  text-align: center;
+  white-space: nowrap;
+  color: transparent;
+  background: linear-gradient(180deg, #FFFFFF 26.75%, rgba(255, 255, 255, 0) 91.19%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  opacity: 0.3;
+  pointer-events: none;
+  user-select: none;
+}
+
+.influx-hero__waves {
+  position: absolute;
+  z-index: 2;
+  left: 2.64%;
+  top: 28.32%;
+  width: 94.79%;
+  height: 17.92%;
+  display: block;
+  pointer-events: none;
+}
+
+.influx-hero__platforms {
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+  pointer-events: none;
+}
+
+.influx-hero__platform {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 0.3em;
+  padding: 0.28em 0.62em;
+  border-radius: 999px;
+  background: white;
+  box-shadow: 0 0 0 4px #ffffff45, 0 8px 22px #58338124;
+  color: #171717;
+  font: 600 clamp(13px, 1.08vw, 19px)/1.2 Inter, sans-serif;
+  user-select: none;
+}
+
+.influx-hero__platform img {
+  width: 1.25em;
+  height: 1.25em;
+}
+
+.influx-hero__platform--instagram {
+  left: 9.4%;
+  top: 34.451%;
+}
+
+.influx-hero__platform--x {
+  left: 21%;
+  top: 25.087%;
+}
+
+.influx-hero__platform--youtube {
+  left: 29%;
+  top: 38.960%;
+}
+
+.influx-hero__platform--tiktok {
+  left: 39.5%;
+  top: 27%;
+}
+
+.influx-hero__woman {
+  position: absolute;
+  z-index: 3;
+  left: 46.25%;
+  top: 13.53%;
+  width: 40.49%;
+  height: 76.76%;
+  display: block;
+  object-fit: contain;
+  pointer-events: none;
+  user-select: none;
+}
+
+.influx-hero__impression-card {
+  position: absolute;
+  z-index: 4;
+  left: 74.93%;
+  top: 49.02%;
+  width: 13.3333vw;
+  height: 8.0556vw;
+  box-sizing: border-box;
+  border-radius: 0.8333vw;
+  background: #FFFFFF;
+  box-shadow:
+    0 0 0 0.2778vw rgba(255, 255, 255, 0.10),
+    0 0.2778vw 1.6667vw rgba(22, 37, 93, 0.12);
+}
+
+.influx-hero__impression-title {
+  position: absolute;
+  left: 1.0417vw;
+  top: 1.1111vw;
+  width: 11.3194vw;
+  margin: 0;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-size: 1.3889vw;
+  font-weight: 700;
+  line-height: 1.6667vw;
+  letter-spacing: -0.04em;
+  color: #1F2329;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.influx-hero__impression-subtitle {
+  position: absolute;
+  left: 1.0417vw;
+  top: 3.0556vw;
+  margin: 0;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-size: 0.8333vw;
+  font-weight: 400;
+  line-height: 1.6667vw;
+  color: #4E5969;
+  white-space: nowrap;
+}
+
+.influx-hero__avatars {
+  position: absolute;
+  left: 1.0417vw;
+  top: 5.1389vw;
+  display: flex;
+  align-items: center;
+}
+
+.influx-hero__avatars img {
+  display: block;
+  width: 2.2222vw;
+  height: 2.2222vw;
+  box-sizing: border-box;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.influx-hero__avatars img + img {
+  margin-left: -0.2778vw;
+}
+
+.influx-hero__bottom-fade {
+  position: absolute;
+  z-index: 5;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 31.21%;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(245, 240, 250, 0) 0%, #F5F0FA 66.67%, #F5F0FA 100%);
+}
+
+.influx-hero__title {
+  position: absolute;
+  z-index: 6;
+  left: 9.79%;
+  top: 54.10%;
+  width: 46.74%;
+  margin: 0;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-size: clamp(48px, 5.5556vw, 80px);
+  font-weight: 900;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: #1D2129;
+  text-align: left;
+}
+
+@media (max-width: 900px) {
+  .influx-hero__canvas {
+    aspect-ratio: auto;
+    min-height: 760px;
+  }
+
+  .influx-hero__wordmark {
+    top: 96px;
+    left: -16%;
+    width: 132%;
+    transform: none;
+    font-size: clamp(92px, 28vw, 160px);
+    line-height: 1;
+  }
+
+  .influx-hero__waves {
+    left: -10%;
+    top: 120px;
+    width: 120%;
+    height: 130px;
+    opacity: 0.35;
+  }
+
+  .influx-hero__platforms {
+    inset: 88px 16px auto;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .influx-hero__platform {
+    position: static;
+    font-size: clamp(11px, 3.4vw, 15px);
+  }
+
+  .influx-hero__title {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: auto;
+    margin: 0;
+    padding: 205px 20px 0;
+    font-size: clamp(38px, 9.5vw, 54px);
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+  }
+
+  .influx-hero__woman {
+    left: auto;
+    right: -46px;
+    top: auto;
+    bottom: 22px;
+    width: min(72vw, 440px);
+    height: auto;
+  }
+
+  .influx-hero__impression-card {
+    left: auto;
+    right: 16px;
+    top: auto;
+    bottom: 112px;
+    width: 170px;
+    height: 104px;
+    border-radius: 12px;
+    box-shadow:
+      0 0 0 3px rgba(255, 255, 255, 0.10),
+      0 4px 18px rgba(22, 37, 93, 0.12);
+  }
+
+  .influx-hero__impression-title {
+    left: 13px;
+    top: 13px;
+    width: auto;
+    font-size: 17px;
+    line-height: 20px;
+    letter-spacing: -0.045em;
+  }
+
+  .influx-hero__impression-subtitle {
+    left: 13px;
+    top: 36px;
+    font-size: 10.5px;
+    line-height: 20px;
+  }
+
+  .influx-hero__avatars {
+    left: 13px;
+    top: 62px;
+  }
+
+  .influx-hero__avatars img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .influx-hero__avatars img + img {
+    margin-left: -4px;
+  }
+
+  .influx-hero__bottom-fade {
+    height: 210px;
+  }
+}

@@ -1,0 +1,156 @@
+/* 方案11 主题覆盖：页面整体浅紫背景 */
+
+/* 保留导航 Logo 的占位、链接和无障碍名称，替换整组视觉。 */
+nav a.framer-6xSGS > .framer-n7ytqd > * {
+  opacity: 0 !important;
+}
+
+nav a.framer-6xSGS > .framer-n7ytqd::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("./assets/influx-nav-logo.svg") center / contain no-repeat;
+  pointer-events: none;
+}
+
+:root,
+:root body {
+  --token-625c8615-89f6-4375-add0-b15b2226f442: #F5F0FA !important;
+}
+
+/* Use the existing Influx wordmark silhouette in white on the mission card. */
+#our-mission a[data-framer-name="Logo v2"] > .framer-n7ytqd {
+  width: 112px;
+  height: 56px;
+  padding: 0;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+#our-mission a[data-framer-name="Logo v2"] > .framer-n7ytqd::after,
+#our-mission a[data-framer-name="Logo v2"] .framer-bbdj6i {
+  display: none;
+}
+
+#our-mission a[data-framer-name="Logo v2"]::after {
+  content: "" / "Influx";
+  position: absolute;
+  inset: 0;
+  background: #fff;
+  mask: url("./assets/influx-nav-logo.svg") center / contain no-repeat;
+  pointer-events: none;
+}
+
+html,
+body,
+#main,
+#main > .framer-Rckti.framer-tgx228 {
+  background: #F5F0FA !important;
+  background-color: #F5F0FA !important;
+}
+
+/* 隐藏不需要的整段模块；使用 display:none 使其不占布局空间。
+   Framer 运行时需要保留对应 DOM 节点以避免 hydration 报错，因此不直接删除节点。 */
+#mid-cta,
+#client-quote,
+#client-quote-1,
+#case-studies-section,
+#testimonials,
+section[data-framer-name="Book a Call"] {
+  display: none !important;
+}
+
+/* 移除导航和页脚中指向已隐藏模块的入口。 */
+a[href="/#case-studies-section"],
+a[href="#case-studies-section"],
+a[href="/#testimonials"],
+a[href="#testimonials"] {
+  display: none !important;
+}
+
+/* 沿 Our Mission 的原有圆弧展示四个圆形平台标识。 */
+#our-mission .framer-WYrwI {
+  transform: none !important;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #our-mission .framer-WYrwI {
+    animation: influx-platform-orbit 18s linear infinite;
+  }
+
+  @keyframes influx-platform-orbit {
+    to { rotate: 1turn; }
+  }
+}
+
+#our-mission .framer-WYrwI > :is(.framer-1ofcp3r, .framer-f33jxj) {
+  display: none !important;
+}
+
+#our-mission .framer-WYrwI > :is(.framer-epeses, .framer-zle92s, .framer-teqyn9, .framer-k4htht) {
+  top: calc(50% - (50% - 0.7px) * cos(var(--platform-angle))) !important;
+  left: calc(50% + (50% - 0.7px) * sin(var(--platform-angle))) !important;
+  right: auto !important;
+  bottom: auto !important;
+  width: 79px !important;
+  height: 79px !important;
+  transform: translate(-50%, -50%) !important;
+  background: transparent !important;
+  border-radius: 50%;
+  box-shadow: 0 8px 18px #32254a24 !important;
+}
+
+#our-mission .framer-WYrwI > :is(.framer-epeses, .framer-zle92s, .framer-teqyn9, .framer-k4htht) > * {
+  opacity: 0 !important;
+}
+
+#our-mission .framer-WYrwI > :is(.framer-epeses, .framer-zle92s, .framer-teqyn9, .framer-k4htht)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border-radius: inherit;
+  background: var(--platform-icon) center / contain no-repeat;
+}
+
+#our-mission .framer-WYrwI > .framer-epeses {
+  --platform-icon: url("./assets/influx-hero/icon-instagram.svg");
+  --platform-angle: -135deg;
+}
+
+#our-mission .framer-WYrwI > .framer-zle92s {
+  --platform-icon: url("./assets/influx-hero/icon-x.svg");
+  --platform-angle: -45deg;
+}
+
+#our-mission .framer-WYrwI > .framer-teqyn9 {
+  --platform-icon: url("./assets/influx-hero/icon-youtube.svg");
+  --platform-angle: 45deg;
+}
+
+#our-mission .framer-WYrwI > .framer-k4htht {
+  --platform-icon: url("./assets/influx-hero/icon-tiktok.svg");
+  --platform-angle: 135deg;
+}
+
+/* 隐藏页脚中与官网无关的 Framer / TitanStudio 制作者署名。 */
+footer .framer-9ls2c0 {
+  display: none !important;
+}
+
+/* Remove the square footer logo and its layout slot. */
+footer .framer-saebix-container:has(> a[data-framer-name="Logo v2"]) {
+  display: none !important;
+}
+
+/* 页脚底部超大字标：视觉居中并优化字距 */
+footer .framer-nbwrkr svg.framer-eieq8l foreignObject.framer-fit-text p {
+  text-align: center !important;
+  white-space: nowrap;
+}
+
+footer .framer-nbwrkr svg.framer-eieq8l foreignObject.framer-fit-text p > span {
+  letter-spacing: 0.10em !important;
+  position: relative;
+  left: -0.06em;
+}

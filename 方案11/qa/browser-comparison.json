@@ -1,0 +1,583 @@
+{
+  "desktop": {
+    "reference": {
+      "/": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Inter, \"Inter Placeholder\", sans-serif",
+            "size": "72px",
+            "text": "Turn your Organic Content into your most predictable Sales Channel"
+          }
+        ],
+        "height": 11768,
+        "iframes": [
+          "https://app.cal.com/framer-placeholder/default/embed?layout=month_view&theme=light&embedType=inline&embed=cal-cekdog7nime",
+          "https://framer.com/edit?framerSiteId=98cde43097466552928fb23542fe5694748b2f762fe2bb7cc21315e42c3020d6&source=rankup-content-agency.framer.website&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%2C%22onPageLocalizationSupport%22%3Atrue%2C%22onPageMoveTool%22%3Atrue%7D&loadStart=1794881483072"
+        ],
+        "remote": 89,
+        "title": "Rankup - Framer Template",
+        "width": 1440
+      },
+      "/blogs": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Inter, \"Inter Placeholder\", sans-serif",
+            "size": "56px",
+            "text": "Our Recent Blogs"
+          }
+        ],
+        "height": 1672,
+        "iframes": [],
+        "remote": 5,
+        "title": "Rankup - Framer Template",
+        "width": 1440
+      },
+      "/terms-policy/terms-and-conditions": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Almarai, \"Almarai Placeholder\", sans-serif",
+            "size": "64px",
+            "text": "Terms and Conditions"
+          }
+        ],
+        "height": 1898,
+        "iframes": [],
+        "remote": 2,
+        "title": "Terms and Conditions - My Framer Site",
+        "width": 1440
+      },
+      "/terms-policy/privacy-policy": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Almarai, \"Almarai Placeholder\", sans-serif",
+            "size": "64px",
+            "text": "Privacy Policy"
+          }
+        ],
+        "height": 1899,
+        "iframes": [
+          "https://framer.com/edit?framerSiteId=98cde43097466552928fb23542fe5694748b2f762fe2bb7cc21315e42c3020d6&source=rankup-content-agency.framer.website&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%2C%22onPageLocalizationSupport%22%3Atrue%2C%22onPageMoveTool%22%3Atrue%7D&loadStart=1794881519778"
+        ],
+        "remote": 2,
+        "title": "Privacy Policy - My Framer Site",
+        "width": 1440
+      },
+      "/blogs/why-most-campaigns-fail-(and-how-to-fix-them)": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Inter, \"Inter Placeholder\", sans-serif",
+            "size": "72px",
+            "text": "Why Most Campaigns Fail (And How to Fix Them)"
+          }
+        ],
+        "height": 4809,
+        "iframes": [],
+        "remote": 8,
+        "title": "Why Most Campaigns Fail (And How to Fix Them) - My Framer Site",
+        "width": 1440
+      },
+      "/blogs/the-modern-marketing-stack-every-agency-needs": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Inter, \"Inter Placeholder\", sans-serif",
+            "size": "72px",
+            "text": "The Modern Marketing Stack Every Agency Needs"
+          }
+        ],
+        "height": 3529,
+        "iframes": [],
+        "remote": 5,
+        "title": "The Modern Marketing Stack Every Agency Needs - My Framer Site",
+        "width": 1440
+      },
+      "/blogs/how-smart-agencies-turn-traffic-into-revenue": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Inter, \"Inter Placeholder\", sans-serif",
+            "size": "72px",
+            "text": "How Smart Agencies Turn Traffic Into Revenue"
+          }
+        ],
+        "height": 3442,
+        "iframes": [],
+        "remote": 5,
+        "title": "How Smart Agencies Turn Traffic Into Revenue - My Framer Site",
+        "width": 1440
+      }
+    },
+    "local": {
+      "/": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Inter, \"Inter Placeholder\", sans-serif",
+            "size": "72px",
+            "text": "Turn your Organic Content into your most predictable Sales Channel"
+          }
+        ],
+        "height": 11768,
+        "iframes": [
+          "https://app.cal.com/framer-placeholder/default/embed?layout=month_view&theme=light&embedType=inline&embed=cal-2rhgi22djrm",
+          "https://framer.com/edit?framerSiteId=98cde43097466552928fb23542fe5694748b2f762fe2bb7cc21315e42c3020d6&source=127.0.0.1&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%2C%22onPageLocalizationSupport%22%3Atrue%2C%22onPageMoveTool%22%3Atrue%7D&loadStart=1794881671479"
+        ],
+        "remote": 0,
+        "title": "Rankup - Framer Template",
+        "width": 1440
+      },
+      "/blogs": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Inter, \"Inter Placeholder\", sans-serif",
+            "size": "56px",
+            "text": "Our Recent Blogs"
+          }
+        ],
+        "height": 1672,
+        "iframes": [],
+        "remote": 0,
+        "title": "Rankup - Framer Template",
+        "width": 1440
+      },
+      "/terms-policy/terms-and-conditions": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Almarai, \"Almarai Placeholder\", sans-serif",
+            "size": "64px",
+            "text": "Terms and Conditions"
+          }
+        ],
+        "height": 1898,
+        "iframes": [],
+        "remote": 0,
+        "title": "Terms and Conditions - My Framer Site",
+        "width": 1440
+      },
+      "/terms-policy/privacy-policy": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Almarai, \"Almarai Placeholder\", sans-serif",
+            "size": "64px",
+            "text": "Privacy Policy"
+          }
+        ],
+        "height": 1899,
+        "iframes": [],
+        "remote": 0,
+        "title": "Privacy Policy - My Framer Site",
+        "width": 1440
+      },
+      "/blogs/why-most-campaigns-fail-(and-how-to-fix-them)": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Inter, \"Inter Placeholder\", sans-serif",
+            "size": "72px",
+            "text": "Why Most Campaigns Fail (And How to Fix Them)"
+          }
+        ],
+        "height": 4809,
+        "iframes": [],
+        "remote": 0,
+        "title": "Why Most Campaigns Fail (And How to Fix Them) - My Framer Site",
+        "width": 1440
+      },
+      "/blogs/the-modern-marketing-stack-every-agency-needs": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Inter, \"Inter Placeholder\", sans-serif",
+            "size": "72px",
+            "text": "The Modern Marketing Stack Every Agency Needs"
+          }
+        ],
+        "height": 3529,
+        "iframes": [],
+        "remote": 0,
+        "title": "The Modern Marketing Stack Every Agency Needs - My Framer Site",
+        "width": 1440
+      },
+      "/blogs/how-smart-agencies-turn-traffic-into-revenue": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Inter, \"Inter Placeholder\", sans-serif",
+            "size": "72px",
+            "text": "How Smart Agencies Turn Traffic Into Revenue"
+          }
+        ],
+        "height": 3442,
+        "iframes": [],
+        "remote": 0,
+        "title": "How Smart Agencies Turn Traffic Into Revenue - My Framer Site",
+        "width": 1440
+      }
+    },
+    "footer": {
+      "/": {
+        "broken": 0,
+        "focus": "Blogs",
+        "max": 10768,
+        "y": 10768
+      },
+      "/blogs": {
+        "broken": 0,
+        "focus": "Blogs",
+        "max": 672,
+        "y": 672.5
+      },
+      "/terms-policy/terms-and-conditions": {
+        "broken": 0,
+        "focus": "Blogs",
+        "max": 898,
+        "y": 898.5
+      },
+      "/terms-policy/privacy-policy": {
+        "broken": 0,
+        "focus": "Blogs",
+        "max": 899,
+        "y": 899
+      },
+      "/blogs/why-most-campaigns-fail-(and-how-to-fix-them)": {
+        "broken": 0,
+        "focus": "Blogs",
+        "max": 3809,
+        "y": 3809
+      },
+      "/blogs/the-modern-marketing-stack-every-agency-needs": {
+        "broken": 0,
+        "focus": "Blogs",
+        "max": 2529,
+        "y": 2529
+      },
+      "/blogs/how-smart-agencies-turn-traffic-into-revenue": {
+        "broken": 2,
+        "focus": "Blogs",
+        "max": 2442,
+        "y": 2442.5,
+        "recheck": []
+      }
+    }
+  },
+  "mobile": {
+    "reference": {
+      "/": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "\"Source Serif 4\", \"Source Serif 4 Placeholder\", serif",
+            "size": "38px",
+            "text": "Turn your Organic Content into your most predictable Sales Channel"
+          }
+        ],
+        "height": 15502,
+        "iframes": [
+          "https://app.cal.com/framer-placeholder/default/embed?layout=month_view&theme=light&embedType=inline&embed=cal-fotjhd9shd",
+          "https://framer.com/edit?framerSiteId=98cde43097466552928fb23542fe5694748b2f762fe2bb7cc21315e42c3020d6&source=rankup-content-agency.framer.website&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%2C%22onPageLocalizationSupport%22%3Atrue%2C%22onPageMoveTool%22%3Atrue%7D&loadStart=1794881520310"
+        ],
+        "remote": 96,
+        "title": "Rankup - Framer Template",
+        "width": 390
+      },
+      "/blogs": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Inter, \"Inter Placeholder\", sans-serif",
+            "size": "38px",
+            "text": "Our Recent Blogs"
+          }
+        ],
+        "height": 2635,
+        "iframes": [],
+        "remote": 5,
+        "title": "Rankup - Framer Template",
+        "width": 390
+      },
+      "/terms-policy/terms-and-conditions": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Almarai, \"Almarai Placeholder\", sans-serif",
+            "size": "64px",
+            "text": "Terms and Conditions"
+          }
+        ],
+        "height": 2348,
+        "iframes": [],
+        "remote": 2,
+        "title": "Terms and Conditions - My Framer Site",
+        "width": 390
+      },
+      "/terms-policy/privacy-policy": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Almarai, \"Almarai Placeholder\", sans-serif",
+            "size": "64px",
+            "text": "Privacy Policy"
+          }
+        ],
+        "height": 2402,
+        "iframes": [
+          "https://framer.com/edit?framerSiteId=98cde43097466552928fb23542fe5694748b2f762fe2bb7cc21315e42c3020d6&source=rankup-content-agency.framer.website&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%2C%22onPageLocalizationSupport%22%3Atrue%2C%22onPageMoveTool%22%3Atrue%7D&loadStart=1794881524681"
+        ],
+        "remote": 2,
+        "title": "Privacy Policy - My Framer Site",
+        "width": 390
+      },
+      "/blogs/why-most-campaigns-fail-(and-how-to-fix-them)": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Inter, \"Inter Placeholder\", sans-serif",
+            "size": "46px",
+            "text": "Why Most Campaigns Fail (And How to Fix Them)"
+          }
+        ],
+        "height": 5001,
+        "iframes": [],
+        "remote": 5,
+        "title": "Why Most Campaigns Fail (And How to Fix Them) - My Framer Site",
+        "width": 390
+      },
+      "/blogs/the-modern-marketing-stack-every-agency-needs": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Inter, \"Inter Placeholder\", sans-serif",
+            "size": "46px",
+            "text": "The Modern Marketing Stack Every Agency Needs"
+          }
+        ],
+        "height": 3759,
+        "iframes": [],
+        "remote": 5,
+        "title": "The Modern Marketing Stack Every Agency Needs - My Framer Site",
+        "width": 390
+      },
+      "/blogs/how-smart-agencies-turn-traffic-into-revenue": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Inter, \"Inter Placeholder\", sans-serif",
+            "size": "46px",
+            "text": "How Smart Agencies Turn Traffic Into Revenue"
+          }
+        ],
+        "height": 3682,
+        "iframes": [],
+        "remote": 5,
+        "title": "How Smart Agencies Turn Traffic Into Revenue - My Framer Site",
+        "width": 390
+      }
+    },
+    "local": {
+      "/": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "\"Source Serif 4\", \"Source Serif 4 Placeholder\", serif",
+            "size": "38px",
+            "text": "Turn your Organic Content into your most predictable Sales Channel"
+          }
+        ],
+        "height": 15502,
+        "iframes": [
+          "https://app.cal.com/framer-placeholder/default/embed?layout=month_view&theme=light&embedType=inline&embed=cal-df2iex3inr",
+          "https://framer.com/edit?framerSiteId=98cde43097466552928fb23542fe5694748b2f762fe2bb7cc21315e42c3020d6&source=127.0.0.1&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%2C%22onPageLocalizationSupport%22%3Atrue%2C%22onPageMoveTool%22%3Atrue%7D&loadStart=1794881664365"
+        ],
+        "remote": 0,
+        "title": "Rankup - Framer Template",
+        "width": 390
+      },
+      "/blogs": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Inter, \"Inter Placeholder\", sans-serif",
+            "size": "38px",
+            "text": "Our Recent Blogs"
+          }
+        ],
+        "height": 2635,
+        "iframes": [],
+        "remote": 0,
+        "title": "Rankup - Framer Template",
+        "width": 390
+      },
+      "/terms-policy/terms-and-conditions": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Almarai, \"Almarai Placeholder\", sans-serif",
+            "size": "64px",
+            "text": "Terms and Conditions"
+          }
+        ],
+        "height": 2348,
+        "iframes": [],
+        "remote": 0,
+        "title": "Terms and Conditions - My Framer Site",
+        "width": 390
+      },
+      "/terms-policy/privacy-policy": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Almarai, \"Almarai Placeholder\", sans-serif",
+            "size": "64px",
+            "text": "Privacy Policy"
+          }
+        ],
+        "height": 2402,
+        "iframes": [],
+        "remote": 0,
+        "title": "Privacy Policy - My Framer Site",
+        "width": 390
+      },
+      "/blogs/why-most-campaigns-fail-(and-how-to-fix-them)": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Inter, \"Inter Placeholder\", sans-serif",
+            "size": "46px",
+            "text": "Why Most Campaigns Fail (And How to Fix Them)"
+          }
+        ],
+        "height": 5001,
+        "iframes": [],
+        "remote": 0,
+        "title": "Why Most Campaigns Fail (And How to Fix Them) - My Framer Site",
+        "width": 390
+      },
+      "/blogs/the-modern-marketing-stack-every-agency-needs": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Inter, \"Inter Placeholder\", sans-serif",
+            "size": "46px",
+            "text": "The Modern Marketing Stack Every Agency Needs"
+          }
+        ],
+        "height": 3759,
+        "iframes": [],
+        "remote": 0,
+        "title": "The Modern Marketing Stack Every Agency Needs - My Framer Site",
+        "width": 390
+      },
+      "/blogs/how-smart-agencies-turn-traffic-into-revenue": {
+        "broken": [],
+        "h1": [
+          {
+            "font": "Inter, \"Inter Placeholder\", sans-serif",
+            "size": "46px",
+            "text": "How Smart Agencies Turn Traffic Into Revenue"
+          }
+        ],
+        "height": 3682,
+        "iframes": [],
+        "remote": 0,
+        "title": "How Smart Agencies Turn Traffic Into Revenue - My Framer Site",
+        "width": 390
+      }
+    },
+    "footer": {
+      "/": {
+        "broken": 0,
+        "focus": "Blogs",
+        "max": 14658,
+        "y": 14658.5
+      },
+      "/blogs": {
+        "broken": 0,
+        "focus": "Blogs",
+        "max": 1791,
+        "y": 1791
+      },
+      "/terms-policy/terms-and-conditions": {
+        "broken": 0,
+        "focus": "Blogs",
+        "max": 1504,
+        "y": 1504.5
+      },
+      "/terms-policy/privacy-policy": {
+        "broken": 0,
+        "focus": "Blogs",
+        "max": 1558,
+        "y": 1558
+      },
+      "/blogs/why-most-campaigns-fail-(and-how-to-fix-them)": {
+        "broken": 0,
+        "focus": "Blogs",
+        "max": 4157,
+        "y": 4157
+      },
+      "/blogs/the-modern-marketing-stack-every-agency-needs": {
+        "broken": 0,
+        "focus": "Blogs",
+        "max": 2915,
+        "y": 2915.5
+      },
+      "/blogs/how-smart-agencies-turn-traffic-into-revenue": {
+        "broken": 0,
+        "focus": "Blogs",
+        "max": 2838,
+        "y": 2838.5
+      }
+    }
+  },
+  "formal": {
+    "rBooking": {
+      "cal": true,
+      "hash": "#Book%20a%20Call",
+      "scroll": 10567
+    },
+    "rList": {
+      "url": "http://127.0.0.1:56322/blogs",
+      "heading": [
+        {
+          "font": "\"Source Serif 4\", \"Source Serif 4 Placeholder\", serif",
+          "size": "48px",
+          "text": "Turn your Organic Content into your most predictable Sales Channel"
+        }
+      ]
+    },
+    "rDetail": {
+      "url": "http://127.0.0.1:56322/blogs/why-most-campaigns-fail-(and-how-to-fix-them)",
+      "heading": [
+        {
+          "font": "Inter, \"Inter Placeholder\", sans-serif",
+          "size": "58px",
+          "text": "Why Most Campaigns Fail (And How to Fix Them)"
+        }
+      ]
+    }
+  },
+  "playback": {
+    "anEarlierTransform": [
+      "translateY(-2322px)"
+    ],
+    "rankBeforeSlide": "translateY(-2931.95px)",
+    "rankCycleAfter": [
+      {
+        "playing": [
+          [
+            "/assets/3a5ec375e0b5aacd-OVsJgvwWFT6qAnLfVrrlMz64sU.mp4",
+            4.269174
+          ]
+        ],
+        "transform": "translateY(-3485px)"
+      }
+    ]
+  }
+}

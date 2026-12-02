@@ -1,0 +1,288 @@
+{
+  "local_files_checked": 84,
+  "manifest_assets_checked": 85,
+  "missing": [],
+  "hash_mismatches": [],
+  "external": [
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/pricing"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/brand-video-insights"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/tiktok-brand-video-insights"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/instagram-brand-video-insights"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/youtube-brand-video-insights"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/influencer-email-finder"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/tiktok-email-finder"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/instagram-email-finder"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/youtube-email-finder"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/x-email-finder"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/social-video-downloader"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/tiktok-video-downloader"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/instagram-reels-downloader"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/youtube-video-downloader"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/twitter-video-downloader"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/facebook-video-downloader"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/fake-follower-checker"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/tiktok-fake-follower-checker"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/instagram-fake-follower-checker"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/youtube-fake-follower-checker"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/engagement-rate-calculator"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/instagram-engagement-rate-calculator"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/tiktok-engagement-rate-calculator"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/youtube-engagement-rate-calculator"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/x-engagement-rate-calculator"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/influencer-outreach-email-generator"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/influencer-campaign-brief-generator"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/influencer-marketing-budget-calculator"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/influencer-marketing-roi-calculator"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/earned-media-value-calculator"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/free-tools/influencer-cpm-calculator"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/blog"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/blog/influencer-marketing-budget"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/blog/earned-media-value-formula"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/blog/influencer-marketing-roi"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/zh"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://app.influxcreator.com/en/workroom"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/pricing?tab=tools"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/about"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/terms-of-service"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/user-agreement"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/privacy-policy"
+    },
+    {
+      "source": "index.html",
+      "kind": "navigation",
+      "url": "https://influxcreator.com/cookie-policy"
+    }
+  ],
+  "runtime_routes": [],
+  "download_failures": [],
+  "runtime_review": [
+    {
+      "page": "https://influxcreator.com/",
+      "kind": "script-dependency-review",
+      "url": "https://influxcreator.com/_next/static/chunks/0eki-1aismnmf.js"
+    },
+    {
+      "page": "https://influxcreator.com/",
+      "kind": "script-dependency-review",
+      "url": "https://influxcreator.com/_next/static/chunks/2amjyftbwnynm.js"
+    },
+    {
+      "page": "https://influxcreator.com/",
+      "kind": "script-dependency-review",
+      "url": "https://influxcreator.com/_next/static/chunks/2f20im2phdxyc.js"
+    },
+    {
+      "page": "https://influxcreator.com/",
+      "kind": "script-dependency-review",
+      "url": "https://influxcreator.com/_next/static/chunks/turbopack-077hmtqrhcoji.js"
+    },
+    {
+      "page": "https://influxcreator.com/",
+      "kind": "script-dependency-review",
+      "url": "https://influxcreator.com/_next/static/chunks/10slyxzudmbkl.js"
+    },
+    {
+      "page": "https://influxcreator.com/",
+      "kind": "script-dependency-review",
+      "url": "https://influxcreator.com/_next/static/chunks/456sln636ckpc.js"
+    },
+    {
+      "page": "https://influxcreator.com/",
+      "kind": "script-dependency-review",
+      "url": "https://influxcreator.com/_next/static/chunks/1ot9s48956r7x.js"
+    },
+    {
+      "page": "https://influxcreator.com/",
+      "kind": "script-dependency-review",
+      "url": "https://influxcreator.com/_next/static/chunks/3xvjfgr0jqvt0.js"
+    },
+    {
+      "page": "https://influxcreator.com/",
+      "kind": "script-dependency-review",
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-E2C78YTQ24"
+    },
+    {
+      "page": "https://influxcreator.com/",
+      "kind": "script-dependency-review",
+      "url": "https://influxcreator.com/_next/static/chunks/0cz1d0mv5g_q7.js"
+    },
+    {
+      "page": "https://influxcreator.com/",
+      "kind": "script-dependency-review",
+      "url": "https://influxcreator.com/_next/static/chunks/18nfzkx4m3p_i.js"
+    }
+  ],
+  "note": "Static checks only. External embeds, JS modules, API calls and visual/motion fidelity require browser verification."
+}

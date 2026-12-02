@@ -1,0 +1,1005 @@
+{
+  "captured_at": "2026-12-02T04:22:30.664088+00:00",
+  "selected_urls": [
+    "https://influxcreator.com/"
+  ],
+  "pages": [
+    {
+      "url": "https://influxcreator.com/",
+      "final_url": "https://influxcreator.com/",
+      "path": "index.html",
+      "source_path": "_source/c6ff43f6527d51b6.html.txt"
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://influxcreator.com/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "final_url": "https://influxcreator.com/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "path": "assets/e630c84e5c93218b-0cz1d0mv5g_q7.js",
+      "content_type": "application/javascript",
+      "source_bytes": 112594,
+      "source_sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
+      "modified": false,
+      "saved_bytes": 112594,
+      "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683"
+    },
+    {
+      "url": "https://influxcreator.com/_next/static/chunks/0eki-1aismnmf.js",
+      "final_url": "https://influxcreator.com/_next/static/chunks/0eki-1aismnmf.js",
+      "path": "assets/a4cabd37208f5171-0eki-1aismnmf.js",
+      "content_type": "application/javascript",
+      "source_bytes": 37304,
+      "source_sha256": "11873de2af45c28db131270429be40941fa86b364e87f6f7d1dd6f66e64bde6c",
+      "modified": false,
+      "saved_bytes": 37304,
+      "sha256": "11873de2af45c28db131270429be40941fa86b364e87f6f7d1dd6f66e64bde6c"
+    },
+    {
+      "url": "https://influxcreator.com/_next/static/chunks/10slyxzudmbkl.js",
+      "final_url": "https://influxcreator.com/_next/static/chunks/10slyxzudmbkl.js",
+      "path": "assets/e9a8933ee28b7fd2-10slyxzudmbkl.js",
+      "content_type": "application/javascript",
+      "source_bytes": 14001,
+      "source_sha256": "482b920a070760cd9d6a80ac3b2706c0a59fb5f06b0aaff375841b0b70687647",
+      "modified": false,
+      "saved_bytes": 14001,
+      "sha256": "482b920a070760cd9d6a80ac3b2706c0a59fb5f06b0aaff375841b0b70687647"
+    },
+    {
+      "url": "https://influxcreator.com/_next/static/chunks/172k8huh2ksy7.css",
+      "final_url": "https://influxcreator.com/_next/static/chunks/172k8huh2ksy7.css",
+      "path": "assets/950c4c705151aee9-172k8huh2ksy7.css",
+      "content_type": "text/css",
+      "source_bytes": 89779,
+      "source_sha256": "47e87c1c4b4ff326d576209b9512f4a1bb0e15e8374d33c8ba799ed2e09ff9ca",
+      "modified": true,
+      "saved_bytes": 89884,
+      "sha256": "2f44d894586d31e92b515ef0a70b0f384c491c0e5cbeae76b04d990bbcd6b6cd"
+    },
+    {
+      "url": "https://influxcreator.com/_next/static/chunks/18nfzkx4m3p_i.js",
+      "final_url": "https://influxcreator.com/_next/static/chunks/18nfzkx4m3p_i.js",
+      "path": "assets/1c5fae566bd05a20-18nfzkx4m3p_i.js",
+      "content_type": "application/javascript",
+      "source_bytes": 30399,
+      "source_sha256": "72b93353a332b6a11e1b3e4ecd7045818cae72a29ac12c5437408a42b47a34a2",
+      "modified": false,
+      "saved_bytes": 30399,
+      "sha256": "72b93353a332b6a11e1b3e4ecd7045818cae72a29ac12c5437408a42b47a34a2"
+    },
+    {
+      "url": "https://influxcreator.com/_next/static/chunks/1ot9s48956r7x.js",
+      "final_url": "https://influxcreator.com/_next/static/chunks/1ot9s48956r7x.js",
+      "path": "assets/5b3b3bf2150b5bad-1ot9s48956r7x.js",
+      "content_type": "application/javascript",
+      "source_bytes": 8796,
+      "source_sha256": "aaaee69705eb57bc0cbb5a839b5e7bc554d91d6dad660276f10b0c0190e4d0f2",
+      "modified": false,
+      "saved_bytes": 8796,
+      "sha256": "aaaee69705eb57bc0cbb5a839b5e7bc554d91d6dad660276f10b0c0190e4d0f2"
+    },
+    {
+      "url": "https://influxcreator.com/_next/static/chunks/2a6kqzik-k_fb.css",
+      "final_url": "https://influxcreator.com/_next/static/chunks/2a6kqzik-k_fb.css",
+      "path": "assets/e13fe4b169ccd4f0-2a6kqzik-k_fb.css",
+      "content_type": "text/css",
+      "source_bytes": 5347,
+      "source_sha256": "774cc5dd1e3a0948766a89e0a5633fa4d6067c143a3db6eda6114569ac6bf625",
+      "modified": false,
+      "saved_bytes": 5347,
+      "sha256": "774cc5dd1e3a0948766a89e0a5633fa4d6067c143a3db6eda6114569ac6bf625"
+    },
+    {
+      "url": "https://influxcreator.com/_next/static/chunks/2amjyftbwnynm.js",
+      "final_url": "https://influxcreator.com/_next/static/chunks/2amjyftbwnynm.js",
+      "path": "assets/dc71b573963e4120-2amjyftbwnynm.js",
+      "content_type": "application/javascript",
+      "source_bytes": 356871,
+      "source_sha256": "979958ef2ffe57903cf64348c1dc42141ccc8d731c774ce3dcae0c2e4221db1c",
+      "modified": false,
+      "saved_bytes": 356871,
+      "sha256": "979958ef2ffe57903cf64348c1dc42141ccc8d731c774ce3dcae0c2e4221db1c"
+    },
+    {
+      "url": "https://influxcreator.com/_next/static/chunks/2f20im2phdxyc.js",
+      "final_url": "https://influxcreator.com/_next/static/chunks/2f20im2phdxyc.js",
+      "path": "assets/63a64d80b8213a9c-2f20im2phdxyc.js",
+      "content_type": "application/javascript",
+      "source_bytes": 168314,
+      "source_sha256": "e8cdaf909846529bb5b010c23ffaa946ec52dbe577f7cc3bd20c7f8121538497",
+      "modified": false,
+      "saved_bytes": 168314,
+      "sha256": "e8cdaf909846529bb5b010c23ffaa946ec52dbe577f7cc3bd20c7f8121538497"
+    },
+    {
+      "url": "https://influxcreator.com/_next/static/chunks/3xvjfgr0jqvt0.js",
+      "final_url": "https://influxcreator.com/_next/static/chunks/3xvjfgr0jqvt0.js",
+      "path": "assets/131034b03827b34d-3xvjfgr0jqvt0.js",
+      "content_type": "application/javascript",
+      "source_bytes": 183798,
+      "source_sha256": "2e3a835c250e33c3e9345ff5e5677fbc343a58d21860ba22e88447025bb16f14",
+      "modified": true,
+      "saved_bytes": 182391,
+      "sha256": "8901328ad06d22733f31e64e9d80b274641b09644b3e7576db62ec70449cbd5e"
+    },
+    {
+      "url": "https://influxcreator.com/_next/static/chunks/456sln636ckpc.js",
+      "final_url": "https://influxcreator.com/_next/static/chunks/456sln636ckpc.js",
+      "path": "assets/d3d4c3f9577a7aa7-456sln636ckpc.js",
+      "content_type": "application/javascript",
+      "source_bytes": 8158,
+      "source_sha256": "9fe9725b276fe5a7fee21637901b243cdc58d072483a2a9d482009a425acc836",
+      "modified": false,
+      "saved_bytes": 8158,
+      "sha256": "9fe9725b276fe5a7fee21637901b243cdc58d072483a2a9d482009a425acc836"
+    },
+    {
+      "url": "https://influxcreator.com/_next/static/chunks/turbopack-077hmtqrhcoji.js",
+      "final_url": "https://influxcreator.com/_next/static/chunks/turbopack-077hmtqrhcoji.js",
+      "path": "assets/0fd0689890991803-turbopack-077hmtqrhcoji.js",
+      "content_type": "application/javascript",
+      "source_bytes": 11199,
+      "source_sha256": "3f0ba0c36a0758d76b55b6717fd77e65f46ae1295bb22fa441476e1eb7854d51",
+      "modified": true,
+      "saved_bytes": 12501,
+      "sha256": "1b61df32d833bdd192799acfbb399e3382c38d8336e13cfbc53bcacbe89b1451"
+    },
+    {
+      "url": "https://influxcreator.com/_next/static/media/cover.0dhnvwh96ps4o.png",
+      "final_url": "https://influxcreator.com/_next/static/media/cover.0dhnvwh96ps4o.png",
+      "path": "assets/cb723b310083a2ee-cover.0dhnvwh96ps4o.png",
+      "content_type": "image/png",
+      "source_bytes": 41769,
+      "source_sha256": "478d80fe8a2dd5bfe6acd89754d668cb2a04119881be3ddc5cf3458a04b8ccfb",
+      "modified": false,
+      "saved_bytes": 41769,
+      "sha256": "478d80fe8a2dd5bfe6acd89754d668cb2a04119881be3ddc5cf3458a04b8ccfb"
+    },
+    {
+      "url": "https://influxcreator.com/_next/static/media/cover.0hzr-dgc0tukd.png",
+      "final_url": "https://influxcreator.com/_next/static/media/cover.0hzr-dgc0tukd.png",
+      "path": "assets/29a81e848d33d011-cover.0hzr-dgc0tukd.png",
+      "content_type": "image/png",
+      "source_bytes": 55537,
+      "source_sha256": "e3232f29315f925ea2c30e8a8df70cb6dedce62d30240e2faa1e7f57da44e5e4",
+      "modified": false,
+      "saved_bytes": 55537,
+      "sha256": "e3232f29315f925ea2c30e8a8df70cb6dedce62d30240e2faa1e7f57da44e5e4"
+    },
+    {
+      "url": "https://influxcreator.com/_next/static/media/cover.0w050kb2juu-d.png",
+      "final_url": "https://influxcreator.com/_next/static/media/cover.0w050kb2juu-d.png",
+      "path": "assets/2c604db152353614-cover.0w050kb2juu-d.png",
+      "content_type": "image/png",
+      "source_bytes": 56474,
+      "source_sha256": "f9dcb2ce95d4b45e6ac223fc222e9db155aa5c261020ac0a7afd4bb12bdfdb80",
+      "modified": false,
+      "saved_bytes": 56474,
+      "sha256": "f9dcb2ce95d4b45e6ac223fc222e9db155aa5c261020ac0a7afd4bb12bdfdb80"
+    },
+    {
+      "url": "https://influxcreator.com/icon.png",
+      "final_url": "https://influxcreator.com/icon.png",
+      "path": "assets/66bf8914cd07fcf9-icon.png",
+      "content_type": "image/png",
+      "source_bytes": 1399,
+      "source_sha256": "fbebbb8a5562ff3b9a6d78dd53e4931a0f1804d29c8b5c7155240396fbca257f",
+      "modified": false,
+      "saved_bytes": 1399,
+      "sha256": "fbebbb8a5562ff3b9a6d78dd53e4931a0f1804d29c8b5c7155240396fbca257f"
+    },
+    {
+      "url": "https://influxcreator.com/site/fonts/boldonse.woff2",
+      "final_url": "https://influxcreator.com/site/fonts/boldonse.woff2",
+      "path": "assets/b505f66c449ace08-boldonse.woff2",
+      "content_type": "font/woff2",
+      "source_bytes": 22420,
+      "source_sha256": "0c491bb6e980ba47466123f324de2fb231d274ff2eadde477b72cdf97f2fd592",
+      "modified": false,
+      "saved_bytes": 22420,
+      "sha256": "0c491bb6e980ba47466123f324de2fb231d274ff2eadde477b72cdf97f2fd592"
+    },
+    {
+      "url": "https://influxcreator.com/site/fonts/d-din-bold.woff2",
+      "final_url": "https://influxcreator.com/site/fonts/d-din-bold.woff2",
+      "path": "assets/777627b5c74481e9-d-din-bold.woff2",
+      "content_type": "font/woff2",
+      "source_bytes": 19688,
+      "source_sha256": "626a61b9e3e74164ca0dc761281954456640fec5a54b392452a98e61715d7f0e",
+      "modified": false,
+      "saved_bytes": 19688,
+      "sha256": "626a61b9e3e74164ca0dc761281954456640fec5a54b392452a98e61715d7f0e"
+    },
+    {
+      "url": "https://influxcreator.com/site/fonts/d-din-regular.woff2",
+      "final_url": "https://influxcreator.com/site/fonts/d-din-regular.woff2",
+      "path": "assets/0a9cbe8d384cf265-d-din-regular.woff2",
+      "content_type": "font/woff2",
+      "source_bytes": 19748,
+      "source_sha256": "b8d27b0014567df40175848426faaf229249bf50debfc5424f4c4fe07de3d0ac",
+      "modified": false,
+      "saved_bytes": 19748,
+      "sha256": "b8d27b0014567df40175848426faaf229249bf50debfc5424f4c4fe07de3d0ac"
+    },
+    {
+      "url": "https://influxcreator.com/site/fonts/interdisplay-bold.woff2",
+      "final_url": "https://influxcreator.com/site/fonts/interdisplay-bold.woff2",
+      "path": "assets/c0ccb4396021e1b0-interdisplay-bold.woff2",
+      "content_type": "font/woff2",
+      "source_bytes": 38760,
+      "source_sha256": "9c378a9cfb3fb4224b336aae4c85fa4441c782aac290fcb466d0d6aebcbd202b",
+      "modified": false,
+      "saved_bytes": 38760,
+      "sha256": "9c378a9cfb3fb4224b336aae4c85fa4441c782aac290fcb466d0d6aebcbd202b"
+    },
+    {
+      "url": "https://influxcreator.com/site/fonts/interdisplay-medium.woff2",
+      "final_url": "https://influxcreator.com/site/fonts/interdisplay-medium.woff2",
+      "path": "assets/bf1de46cbdf3c523-interdisplay-medium.woff2",
+      "content_type": "font/woff2",
+      "source_bytes": 38732,
+      "source_sha256": "c4f8f25a81f07b1c31d74f990dca055d0205b6be43fa9f0310bf33ea2c494c9f",
+      "modified": false,
+      "saved_bytes": 38732,
+      "sha256": "c4f8f25a81f07b1c31d74f990dca055d0205b6be43fa9f0310bf33ea2c494c9f"
+    },
+    {
+      "url": "https://influxcreator.com/site/fonts/interdisplay-regular.woff2",
+      "final_url": "https://influxcreator.com/site/fonts/interdisplay-regular.woff2",
+      "path": "assets/8bd5549e663d0661-interdisplay-regular.woff2",
+      "content_type": "font/woff2",
+      "source_bytes": 37676,
+      "source_sha256": "b933129ed884055b8a93f42436b42cf37f05262386798eeec3236b2f9904858e",
+      "modified": false,
+      "saved_bytes": 37676,
+      "sha256": "b933129ed884055b8a93f42436b42cf37f05262386798eeec3236b2f9904858e"
+    },
+    {
+      "url": "https://influxcreator.com/site/fonts/interdisplay-semibold.woff2",
+      "final_url": "https://influxcreator.com/site/fonts/interdisplay-semibold.woff2",
+      "path": "assets/74b0ff04f34d0b0f-interdisplay-semibold.woff2",
+      "content_type": "font/woff2",
+      "source_bytes": 39068,
+      "source_sha256": "e6396038c7d05f6acc3becd5a1968007d59c052792196fc8a61b41b43d60ba2a",
+      "modified": false,
+      "saved_bytes": 39068,
+      "sha256": "e6396038c7d05f6acc3becd5a1968007d59c052792196fc8a61b41b43d60ba2a"
+    },
+    {
+      "url": "https://influxcreator.com/site/fonts/leon-sans-variable.woff2",
+      "final_url": "https://influxcreator.com/site/fonts/leon-sans-variable.woff2",
+      "path": "assets/648746402f1d5296-leon-sans-variable.woff2",
+      "content_type": "font/woff2",
+      "source_bytes": 209244,
+      "source_sha256": "919a328668ada35a2995d2718911d7efc53aacddfc4b0a4e8715cd1c3d63eac4",
+      "modified": false,
+      "saved_bytes": 209244,
+      "sha256": "919a328668ada35a2995d2718911d7efc53aacddfc4b0a4e8715cd1c3d63eac4"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/blue-shape-2.svg",
+      "final_url": "https://influxcreator.com/site/icons/blue-shape-2.svg",
+      "path": "assets/58a72303000d556c-blue-shape-2.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 179,
+      "source_sha256": "22c902e1b91c14a143abc1a764e79609b4649160e90a762813785839cc7c6b03",
+      "modified": false,
+      "saved_bytes": 179,
+      "sha256": "22c902e1b91c14a143abc1a764e79609b4649160e90a762813785839cc7c6b03"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/blue-shape.svg",
+      "final_url": "https://influxcreator.com/site/icons/blue-shape.svg",
+      "path": "assets/de9f42902512f37a-blue-shape.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 186,
+      "source_sha256": "2b39bbaa781dfd2443972c436fce3f07f47ab8f0896d1e05ac0f6d5602ebf165",
+      "modified": false,
+      "saved_bytes": 186,
+      "sha256": "2b39bbaa781dfd2443972c436fce3f07f47ab8f0896d1e05ac0f6d5602ebf165"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/button-arrow.svg",
+      "final_url": "https://influxcreator.com/site/icons/button-arrow.svg",
+      "path": "assets/9af54915dbf031ef-button-arrow.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 669,
+      "source_sha256": "2c71ed81cd8ae9f05bdce7ca845c01c3eff1c5aed5c62b8b94ee0d20e2b4e248",
+      "modified": false,
+      "saved_bytes": 669,
+      "sha256": "2c71ed81cd8ae9f05bdce7ca845c01c3eff1c5aed5c62b8b94ee0d20e2b4e248"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/call-icon.svg",
+      "final_url": "https://influxcreator.com/site/icons/call-icon.svg",
+      "path": "assets/668d304ea56dc7d7-call-icon.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 2374,
+      "source_sha256": "0c64236b0014fa85327f503e64d2e85ab37353da3e28bcaa88718746e44a1827",
+      "modified": false,
+      "saved_bytes": 2374,
+      "sha256": "0c64236b0014fa85327f503e64d2e85ab37353da3e28bcaa88718746e44a1827"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/capability-icon-1.svg",
+      "final_url": "https://influxcreator.com/site/icons/capability-icon-1.svg",
+      "path": "assets/ef6c9ea0572610d4-capability-icon-1.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 2319,
+      "source_sha256": "0122f9a3461f2a9796a2ab16142990b397a30da45e65b4cfcc4480701eb07b19",
+      "modified": false,
+      "saved_bytes": 2319,
+      "sha256": "0122f9a3461f2a9796a2ab16142990b397a30da45e65b4cfcc4480701eb07b19"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/capability-icon-2.svg",
+      "final_url": "https://influxcreator.com/site/icons/capability-icon-2.svg",
+      "path": "assets/419174d9588c1843-capability-icon-2.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 995,
+      "source_sha256": "8feb87ec116646b888cf27838590920a9e98f24f37f53967edd8f3b0c8dfde0f",
+      "modified": false,
+      "saved_bytes": 995,
+      "sha256": "8feb87ec116646b888cf27838590920a9e98f24f37f53967edd8f3b0c8dfde0f"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/capability-icon-3.svg",
+      "final_url": "https://influxcreator.com/site/icons/capability-icon-3.svg",
+      "path": "assets/bccf6863652f2728-capability-icon-3.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 1550,
+      "source_sha256": "e6be13f90c8e0bd3434c8a39abc51bb498b81a11b2e0f73d015bbb006541192d",
+      "modified": false,
+      "saved_bytes": 1550,
+      "sha256": "e6be13f90c8e0bd3434c8a39abc51bb498b81a11b2e0f73d015bbb006541192d"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/capability-icon-4.svg",
+      "final_url": "https://influxcreator.com/site/icons/capability-icon-4.svg",
+      "path": "assets/451c92f306d72691-capability-icon-4.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 1426,
+      "source_sha256": "aab69d6fdc98060c6fc49df1bdcba392b2c22c41616de58f2efb544d42aabff8",
+      "modified": false,
+      "saved_bytes": 1426,
+      "sha256": "aab69d6fdc98060c6fc49df1bdcba392b2c22c41616de58f2efb544d42aabff8"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/chat.svg",
+      "final_url": "https://influxcreator.com/site/icons/chat.svg",
+      "path": "assets/0c6d9f5a930abf53-chat.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 1230,
+      "source_sha256": "ca6a33449ced99631c6a70149e5edc1bd0fa1d15ce11551d7d1c5762f1d18c5b",
+      "modified": false,
+      "saved_bytes": 1230,
+      "sha256": "ca6a33449ced99631c6a70149e5edc1bd0fa1d15ce11551d7d1c5762f1d18c5b"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/eye.svg",
+      "final_url": "https://influxcreator.com/site/icons/eye.svg",
+      "path": "assets/2c9b07228a54a829-eye.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 871,
+      "source_sha256": "d0e82215c612b8ff1b701357dff8e9f23e27c69122453c0b6b965c008dd92614",
+      "modified": false,
+      "saved_bytes": 871,
+      "sha256": "d0e82215c612b8ff1b701357dff8e9f23e27c69122453c0b6b965c008dd92614"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/footer-icon-01.svg",
+      "final_url": "https://influxcreator.com/site/icons/footer-icon-01.svg",
+      "path": "assets/9f45f44a6917d521-footer-icon-01.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 964,
+      "source_sha256": "3c09e2e74bf080174f46a69117de74ba3562e600d318c02194002dfeae98cba3",
+      "modified": false,
+      "saved_bytes": 964,
+      "sha256": "3c09e2e74bf080174f46a69117de74ba3562e600d318c02194002dfeae98cba3"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/green-shape-2.svg",
+      "final_url": "https://influxcreator.com/site/icons/green-shape-2.svg",
+      "path": "assets/a5431320734dc35d-green-shape-2.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 186,
+      "source_sha256": "57345923ea1cd2c656e1f35857f71b55ae9ac635f44dc1cda30860c0c5046583",
+      "modified": false,
+      "saved_bytes": 186,
+      "sha256": "57345923ea1cd2c656e1f35857f71b55ae9ac635f44dc1cda30860c0c5046583"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/green-shape.svg",
+      "final_url": "https://influxcreator.com/site/icons/green-shape.svg",
+      "path": "assets/94774e5ca0817c23-green-shape.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 179,
+      "source_sha256": "bb21eae2fbbc84b30c65dd517777a7d5513f663376d4698937164184729bc637",
+      "modified": false,
+      "saved_bytes": 179,
+      "sha256": "bb21eae2fbbc84b30c65dd517777a7d5513f663376d4698937164184729bc637"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/heart.svg",
+      "final_url": "https://influxcreator.com/site/icons/heart.svg",
+      "path": "assets/d501b078ce1848d8-heart.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 848,
+      "source_sha256": "2ecb2ff503dd75ca3a044c36f8095ab0182af6935f0fe5db77fd87f5d2fc411a",
+      "modified": false,
+      "saved_bytes": 848,
+      "sha256": "2ecb2ff503dd75ca3a044c36f8095ab0182af6935f0fe5db77fd87f5d2fc411a"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/instagram.svg",
+      "final_url": "https://influxcreator.com/site/icons/instagram.svg",
+      "path": "assets/63978d9043f85134-instagram.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 892,
+      "source_sha256": "2899ac6acb8d38a80d1e3eb1c579efebe3343679a66209e889570e336bafbed4",
+      "modified": false,
+      "saved_bytes": 892,
+      "sha256": "2899ac6acb8d38a80d1e3eb1c579efebe3343679a66209e889570e336bafbed4"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/orange-shape-2.svg",
+      "final_url": "https://influxcreator.com/site/icons/orange-shape-2.svg",
+      "path": "assets/167267001cb37423-orange-shape-2.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 179,
+      "source_sha256": "24688f4764ce5ca653402cb395f52eb8fedd10ba88da62bc2dadedaa0ea6e5a4",
+      "modified": false,
+      "saved_bytes": 179,
+      "sha256": "24688f4764ce5ca653402cb395f52eb8fedd10ba88da62bc2dadedaa0ea6e5a4"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/orange-shape.svg",
+      "final_url": "https://influxcreator.com/site/icons/orange-shape.svg",
+      "path": "assets/3c55f61aba859e23-orange-shape.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 186,
+      "source_sha256": "76129cf33808030f38dc313bb7c5c43decceb1a48f777e478a5d4d3f8bccd9d6",
+      "modified": false,
+      "saved_bytes": 186,
+      "sha256": "76129cf33808030f38dc313bb7c5c43decceb1a48f777e478a5d4d3f8bccd9d6"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/pause.svg",
+      "final_url": "https://influxcreator.com/site/icons/pause.svg",
+      "path": "assets/8c3d1f91319e4793-pause.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 556,
+      "source_sha256": "4db00f91b444799c64e70ae1507e9c29172888ff3760c12d49ce8a3dd1eb8548",
+      "modified": false,
+      "saved_bytes": 556,
+      "sha256": "4db00f91b444799c64e70ae1507e9c29172888ff3760c12d49ce8a3dd1eb8548"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/platform-youtube.svg",
+      "final_url": "https://influxcreator.com/site/icons/platform-youtube.svg",
+      "path": "assets/1203636965b4aad4-platform-youtube.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 612,
+      "source_sha256": "c0a4433a302739de4ff38c5590f22b019dbc8d1e5bf547f028d0d760acf1d7e0",
+      "modified": false,
+      "saved_bytes": 612,
+      "sha256": "c0a4433a302739de4ff38c5590f22b019dbc8d1e5bf547f028d0d760acf1d7e0"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/play.svg",
+      "final_url": "https://influxcreator.com/site/icons/play.svg",
+      "path": "assets/d41706314779ccb7-play.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 1011,
+      "source_sha256": "c47b128b50d3f727cc88b4472fea1369e345dc5ca36f7ff638d60b5e3d8f9bbd",
+      "modified": false,
+      "saved_bytes": 1011,
+      "sha256": "c47b128b50d3f727cc88b4472fea1369e345dc5ca36f7ff638d60b5e3d8f9bbd"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/question-icon-1.svg",
+      "final_url": "https://influxcreator.com/site/icons/question-icon-1.svg",
+      "path": "assets/63e6161fd9b7e953-question-icon-1.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 1898,
+      "source_sha256": "84da791e5ecadb7754fe08f15a276bb3f41ceecc086aa0331d48d003825f7586",
+      "modified": false,
+      "saved_bytes": 1898,
+      "sha256": "84da791e5ecadb7754fe08f15a276bb3f41ceecc086aa0331d48d003825f7586"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/tiktok.svg",
+      "final_url": "https://influxcreator.com/site/icons/tiktok.svg",
+      "path": "assets/2191693122c471f3-tiktok.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 3424,
+      "source_sha256": "0de7a02f1c587d40953edd71625896a81a1add67ab1ceff7bd64a35b79ca153d",
+      "modified": false,
+      "saved_bytes": 3424,
+      "sha256": "0de7a02f1c587d40953edd71625896a81a1add67ab1ceff7bd64a35b79ca153d"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/x.svg",
+      "final_url": "https://influxcreator.com/site/icons/x.svg",
+      "path": "assets/0d9539c3ac172421-x.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 477,
+      "source_sha256": "35a02fcf6b10a0c3dae235f9e1c6d652645b7f2491cd6ba6ab80d6cbf0d82764",
+      "modified": false,
+      "saved_bytes": 477,
+      "sha256": "35a02fcf6b10a0c3dae235f9e1c6d652645b7f2491cd6ba6ab80d6cbf0d82764"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/yellow-shape-right.svg",
+      "final_url": "https://influxcreator.com/site/icons/yellow-shape-right.svg",
+      "path": "assets/35f97a93b3e30c33-yellow-shape-right.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 186,
+      "source_sha256": "e875f527e507569dbfe4dca309cfa0003e4c097554cfbc4b434e23104ab995c2",
+      "modified": false,
+      "saved_bytes": 186,
+      "sha256": "e875f527e507569dbfe4dca309cfa0003e4c097554cfbc4b434e23104ab995c2"
+    },
+    {
+      "url": "https://influxcreator.com/site/icons/yellow-shape.svg",
+      "final_url": "https://influxcreator.com/site/icons/yellow-shape.svg",
+      "path": "assets/99b21dedb84ed14e-yellow-shape.svg",
+      "content_type": "image/svg+xml",
+      "source_bytes": 179,
+      "source_sha256": "8929c610dc3e4d7f28dd2d82023069d5ab4d492d7c6724920670ed7ce40ad9d7",
+      "modified": false,
+      "saved_bytes": 179,
+      "sha256": "8929c610dc3e4d7f28dd2d82023069d5ab4d492d7c6724920670ed7ce40ad9d7"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/136239b9ec589fbff186c5c1e25da2c66081edb61fe9cfedefaff52e04f03e18/avatar15.jpg",
+      "final_url": "https://oss.creativault.tech/landing/influx/136239b9ec589fbff186c5c1e25da2c66081edb61fe9cfedefaff52e04f03e18/avatar15.jpg",
+      "path": "assets/9aebfe1237744b60-avatar15.jpg",
+      "content_type": "image/jpeg",
+      "source_bytes": 15727,
+      "source_sha256": "136239b9ec589fbff186c5c1e25da2c66081edb61fe9cfedefaff52e04f03e18",
+      "modified": false,
+      "saved_bytes": 15727,
+      "sha256": "136239b9ec589fbff186c5c1e25da2c66081edb61fe9cfedefaff52e04f03e18"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/1d150b4bc72e6429b4194247978c9b0a3855a2c8b6043f7d2c75f38dfec088cf/avatar18.jpg",
+      "final_url": "https://oss.creativault.tech/landing/influx/1d150b4bc72e6429b4194247978c9b0a3855a2c8b6043f7d2c75f38dfec088cf/avatar18.jpg",
+      "path": "assets/de3903b18d2e8218-avatar18.jpg",
+      "content_type": "image/jpeg",
+      "source_bytes": 13482,
+      "source_sha256": "1d150b4bc72e6429b4194247978c9b0a3855a2c8b6043f7d2c75f38dfec088cf",
+      "modified": false,
+      "saved_bytes": 13482,
+      "sha256": "1d150b4bc72e6429b4194247978c9b0a3855a2c8b6043f7d2c75f38dfec088cf"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/20b03fdee511ecb809e3b384285f1610d365db8807919c91aa3a1bb848bc0ba0/product-ai.webp",
+      "final_url": "https://oss.creativault.tech/landing/influx/20b03fdee511ecb809e3b384285f1610d365db8807919c91aa3a1bb848bc0ba0/product-ai.webp",
+      "path": "assets/321d145280752001-product-ai.webp",
+      "content_type": "image/webp",
+      "source_bytes": 141964,
+      "source_sha256": "20b03fdee511ecb809e3b384285f1610d365db8807919c91aa3a1bb848bc0ba0",
+      "modified": false,
+      "saved_bytes": 141964,
+      "sha256": "20b03fdee511ecb809e3b384285f1610d365db8807919c91aa3a1bb848bc0ba0"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/2fa305570da126fcc1ba85602961043dcdb7a0c7682a2ad1a0d799419a82458b/avatar-10.avif",
+      "final_url": "https://oss.creativault.tech/landing/influx/2fa305570da126fcc1ba85602961043dcdb7a0c7682a2ad1a0d799419a82458b/avatar-10.avif",
+      "path": "assets/3e77c7ee35a85c84-avatar-10.avif",
+      "content_type": "image/avif",
+      "source_bytes": 6091,
+      "source_sha256": "2fa305570da126fcc1ba85602961043dcdb7a0c7682a2ad1a0d799419a82458b",
+      "modified": false,
+      "saved_bytes": 6091,
+      "sha256": "2fa305570da126fcc1ba85602961043dcdb7a0c7682a2ad1a0d799419a82458b"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/325ad12357c169d83ac220f2b2fc02f0b0fafcc962ae841a03af7e75bbbe3898/avatar-01.jpg",
+      "final_url": "https://oss.creativault.tech/landing/influx/325ad12357c169d83ac220f2b2fc02f0b0fafcc962ae841a03af7e75bbbe3898/avatar-01.jpg",
+      "path": "assets/d267e437bd31d6f5-avatar-01.jpg",
+      "content_type": "image/jpeg",
+      "source_bytes": 19306,
+      "source_sha256": "325ad12357c169d83ac220f2b2fc02f0b0fafcc962ae841a03af7e75bbbe3898",
+      "modified": false,
+      "saved_bytes": 19306,
+      "sha256": "325ad12357c169d83ac220f2b2fc02f0b0fafcc962ae841a03af7e75bbbe3898"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/41e06f33240b4f3af0bffdd626cb3c8539c9703a9b53d4ff5897066fe210befb/hero-01-poster.jpg",
+      "final_url": "https://oss.creativault.tech/landing/influx/41e06f33240b4f3af0bffdd626cb3c8539c9703a9b53d4ff5897066fe210befb/hero-01-poster.jpg",
+      "path": "assets/fbf30f616a654a87-hero-01-poster.jpg",
+      "content_type": "image/jpeg",
+      "source_bytes": 31477,
+      "source_sha256": "41e06f33240b4f3af0bffdd626cb3c8539c9703a9b53d4ff5897066fe210befb",
+      "modified": false,
+      "saved_bytes": 31477,
+      "sha256": "41e06f33240b4f3af0bffdd626cb3c8539c9703a9b53d4ff5897066fe210befb"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/4466ee74993332d753483dae50d1ffc532474eae1196d14eb1eda8393ca0f772/workflow-photo-2.jpg",
+      "final_url": "https://oss.creativault.tech/landing/influx/4466ee74993332d753483dae50d1ffc532474eae1196d14eb1eda8393ca0f772/workflow-photo-2.jpg",
+      "path": "assets/c440f25c1c6d763b-workflow-photo-2.jpg",
+      "content_type": "image/jpeg",
+      "source_bytes": 15590,
+      "source_sha256": "4466ee74993332d753483dae50d1ffc532474eae1196d14eb1eda8393ca0f772",
+      "modified": false,
+      "saved_bytes": 15590,
+      "sha256": "4466ee74993332d753483dae50d1ffc532474eae1196d14eb1eda8393ca0f772"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/502af95485c7ff4cdc2d8885857d376d469e71aa2c826ee3d6c5e298c7825b15/avatar-6.avif",
+      "final_url": "https://oss.creativault.tech/landing/influx/502af95485c7ff4cdc2d8885857d376d469e71aa2c826ee3d6c5e298c7825b15/avatar-6.avif",
+      "path": "assets/40c4c2e1d2356af5-avatar-6.avif",
+      "content_type": "image/avif",
+      "source_bytes": 1361,
+      "source_sha256": "502af95485c7ff4cdc2d8885857d376d469e71aa2c826ee3d6c5e298c7825b15",
+      "modified": false,
+      "saved_bytes": 1361,
+      "sha256": "502af95485c7ff4cdc2d8885857d376d469e71aa2c826ee3d6c5e298c7825b15"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/5413df1f4cfb7652145ffbf9049b5972288197a2d8665c6af83de80d55ee62b3/hero-03.mp4",
+      "final_url": "https://oss.creativault.tech/landing/influx/5413df1f4cfb7652145ffbf9049b5972288197a2d8665c6af83de80d55ee62b3/hero-03.mp4",
+      "path": "assets/557889c847c23db0-hero-03.mp4",
+      "content_type": "video/mp4",
+      "source_bytes": 3675326,
+      "source_sha256": "5413df1f4cfb7652145ffbf9049b5972288197a2d8665c6af83de80d55ee62b3",
+      "modified": false,
+      "saved_bytes": 3675326,
+      "sha256": "5413df1f4cfb7652145ffbf9049b5972288197a2d8665c6af83de80d55ee62b3"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/57010b614021d2def4eef7eb7645de809d4d01e5c0ed83c85456380e4229d250/avatar-09.jpg",
+      "final_url": "https://oss.creativault.tech/landing/influx/57010b614021d2def4eef7eb7645de809d4d01e5c0ed83c85456380e4229d250/avatar-09.jpg",
+      "path": "assets/f0e98f4b56cb1cb9-avatar-09.jpg",
+      "content_type": "image/jpeg",
+      "source_bytes": 14675,
+      "source_sha256": "57010b614021d2def4eef7eb7645de809d4d01e5c0ed83c85456380e4229d250",
+      "modified": false,
+      "saved_bytes": 14675,
+      "sha256": "57010b614021d2def4eef7eb7645de809d4d01e5c0ed83c85456380e4229d250"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/5754e5eae18378fd41041963581c8f50fbba1383cd751e98be66411ead3efe7d/avatar-4.avif",
+      "final_url": "https://oss.creativault.tech/landing/influx/5754e5eae18378fd41041963581c8f50fbba1383cd751e98be66411ead3efe7d/avatar-4.avif",
+      "path": "assets/23684e8dfa50e94c-avatar-4.avif",
+      "content_type": "image/avif",
+      "source_bytes": 10893,
+      "source_sha256": "5754e5eae18378fd41041963581c8f50fbba1383cd751e98be66411ead3efe7d",
+      "modified": false,
+      "saved_bytes": 10893,
+      "sha256": "5754e5eae18378fd41041963581c8f50fbba1383cd751e98be66411ead3efe7d"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/5a09d241735ea01885d7d87383a6cd80ecc6d7c894d2570f45cd9599f5d6903d/hero-02-poster.jpg",
+      "final_url": "https://oss.creativault.tech/landing/influx/5a09d241735ea01885d7d87383a6cd80ecc6d7c894d2570f45cd9599f5d6903d/hero-02-poster.jpg",
+      "path": "assets/c788040ad7dea7d8-hero-02-poster.jpg",
+      "content_type": "image/jpeg",
+      "source_bytes": 39568,
+      "source_sha256": "5a09d241735ea01885d7d87383a6cd80ecc6d7c894d2570f45cd9599f5d6903d",
+      "modified": false,
+      "saved_bytes": 39568,
+      "sha256": "5a09d241735ea01885d7d87383a6cd80ecc6d7c894d2570f45cd9599f5d6903d"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/65f5555379df77272e86b17a01901356e79285a212adc9edc59920e121a42497/product-campaigns.webp",
+      "final_url": "https://oss.creativault.tech/landing/influx/65f5555379df77272e86b17a01901356e79285a212adc9edc59920e121a42497/product-campaigns.webp",
+      "path": "assets/6462e22b168800f6-product-campaigns.webp",
+      "content_type": "image/webp",
+      "source_bytes": 169096,
+      "source_sha256": "65f5555379df77272e86b17a01901356e79285a212adc9edc59920e121a42497",
+      "modified": false,
+      "saved_bytes": 169096,
+      "sha256": "65f5555379df77272e86b17a01901356e79285a212adc9edc59920e121a42497"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/6f486f900cd6c71e2ea481b1fa1f6256d2c6c0ec6036a2669b6c06fc309ce689/avatar-7.jpg",
+      "final_url": "https://oss.creativault.tech/landing/influx/6f486f900cd6c71e2ea481b1fa1f6256d2c6c0ec6036a2669b6c06fc309ce689/avatar-7.jpg",
+      "path": "assets/c5fea19e495adbe0-avatar-7.jpg",
+      "content_type": "image/jpeg",
+      "source_bytes": 3817,
+      "source_sha256": "6f486f900cd6c71e2ea481b1fa1f6256d2c6c0ec6036a2669b6c06fc309ce689",
+      "modified": false,
+      "saved_bytes": 3817,
+      "sha256": "6f486f900cd6c71e2ea481b1fa1f6256d2c6c0ec6036a2669b6c06fc309ce689"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/7175ff78bbbc48a448e588139ea7ca5aee9b2bf1247f5efa15bf9756f0638a42/hero-01.webm",
+      "final_url": "https://oss.creativault.tech/landing/influx/7175ff78bbbc48a448e588139ea7ca5aee9b2bf1247f5efa15bf9756f0638a42/hero-01.webm",
+      "path": "assets/cb299dd18a7881e5-hero-01.webm",
+      "content_type": "video/webm",
+      "source_bytes": 6234172,
+      "source_sha256": "7175ff78bbbc48a448e588139ea7ca5aee9b2bf1247f5efa15bf9756f0638a42",
+      "modified": false,
+      "saved_bytes": 6234172,
+      "sha256": "7175ff78bbbc48a448e588139ea7ca5aee9b2bf1247f5efa15bf9756f0638a42"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/779d68e829516df05c407e5d67c89b6e470b8021512c1cee739f78628f605e8d/logo-white.png",
+      "final_url": "https://oss.creativault.tech/landing/influx/779d68e829516df05c407e5d67c89b6e470b8021512c1cee739f78628f605e8d/logo-white.png",
+      "path": "assets/526af17c1f96f8f5-logo-white.png",
+      "content_type": "image/png",
+      "source_bytes": 6426,
+      "source_sha256": "779d68e829516df05c407e5d67c89b6e470b8021512c1cee739f78628f605e8d",
+      "modified": false,
+      "saved_bytes": 6426,
+      "sha256": "779d68e829516df05c407e5d67c89b6e470b8021512c1cee739f78628f605e8d"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/8017dfeadbf77fb6cfbe29e3a382cd93a4d4c592b8a78d298a0691df6fc9ef25/about-poster.jpg",
+      "final_url": "https://oss.creativault.tech/landing/influx/8017dfeadbf77fb6cfbe29e3a382cd93a4d4c592b8a78d298a0691df6fc9ef25/about-poster.jpg",
+      "path": "assets/1187fcf22c9ce51b-about-poster.jpg",
+      "content_type": "image/jpeg",
+      "source_bytes": 34192,
+      "source_sha256": "8017dfeadbf77fb6cfbe29e3a382cd93a4d4c592b8a78d298a0691df6fc9ef25",
+      "modified": false,
+      "saved_bytes": 34192,
+      "sha256": "8017dfeadbf77fb6cfbe29e3a382cd93a4d4c592b8a78d298a0691df6fc9ef25"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/80ad98f750778275dc265d63a663a956f3c2aa993e94ecf57cd1d15f36bc8005/hero-03-poster.jpg",
+      "final_url": "https://oss.creativault.tech/landing/influx/80ad98f750778275dc265d63a663a956f3c2aa993e94ecf57cd1d15f36bc8005/hero-03-poster.jpg",
+      "path": "assets/e87fdbd1ada0042d-hero-03-poster.jpg",
+      "content_type": "image/jpeg",
+      "source_bytes": 34446,
+      "source_sha256": "80ad98f750778275dc265d63a663a956f3c2aa993e94ecf57cd1d15f36bc8005",
+      "modified": false,
+      "saved_bytes": 34446,
+      "sha256": "80ad98f750778275dc265d63a663a956f3c2aa993e94ecf57cd1d15f36bc8005"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/88ad3a98fe989ce2b3ac254d8ccf1095567c171c6a11735d8a7daf4f27808175/product-marketplace.webp",
+      "final_url": "https://oss.creativault.tech/landing/influx/88ad3a98fe989ce2b3ac254d8ccf1095567c171c6a11735d8a7daf4f27808175/product-marketplace.webp",
+      "path": "assets/2d413f6ddf151779-product-marketplace.webp",
+      "content_type": "image/webp",
+      "source_bytes": 123238,
+      "source_sha256": "88ad3a98fe989ce2b3ac254d8ccf1095567c171c6a11735d8a7daf4f27808175",
+      "modified": false,
+      "saved_bytes": 123238,
+      "sha256": "88ad3a98fe989ce2b3ac254d8ccf1095567c171c6a11735d8a7daf4f27808175"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/940282a9f4847d0186d102c1a2d113e27b821d7736b0ca2cf671ae52b86e3414/hero-02.mp4",
+      "final_url": "https://oss.creativault.tech/landing/influx/940282a9f4847d0186d102c1a2d113e27b821d7736b0ca2cf671ae52b86e3414/hero-02.mp4",
+      "path": "assets/e9fe788296738017-hero-02.mp4",
+      "content_type": "video/mp4",
+      "source_bytes": 1151054,
+      "source_sha256": "940282a9f4847d0186d102c1a2d113e27b821d7736b0ca2cf671ae52b86e3414",
+      "modified": false,
+      "saved_bytes": 1151054,
+      "sha256": "940282a9f4847d0186d102c1a2d113e27b821d7736b0ca2cf671ae52b86e3414"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/9571db37e9bf72492b3e07fb8da5510e6276b364cf2041b9d7b2f3e99aeeed13/hero-01.mp4",
+      "final_url": "https://oss.creativault.tech/landing/influx/9571db37e9bf72492b3e07fb8da5510e6276b364cf2041b9d7b2f3e99aeeed13/hero-01.mp4",
+      "path": "assets/940807c3a8caaece-hero-01.mp4",
+      "content_type": "video/mp4",
+      "source_bytes": 4055345,
+      "source_sha256": "9571db37e9bf72492b3e07fb8da5510e6276b364cf2041b9d7b2f3e99aeeed13",
+      "modified": false,
+      "saved_bytes": 4055345,
+      "sha256": "9571db37e9bf72492b3e07fb8da5510e6276b364cf2041b9d7b2f3e99aeeed13"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/a224f0b8705e97f6d732784da7d35e74ba73fce7bcd8ed9b35aa37b40ee90b05/product-insight.webp",
+      "final_url": "https://oss.creativault.tech/landing/influx/a224f0b8705e97f6d732784da7d35e74ba73fce7bcd8ed9b35aa37b40ee90b05/product-insight.webp",
+      "path": "assets/262b2e70e463961d-product-insight.webp",
+      "content_type": "image/webp",
+      "source_bytes": 178040,
+      "source_sha256": "a224f0b8705e97f6d732784da7d35e74ba73fce7bcd8ed9b35aa37b40ee90b05",
+      "modified": false,
+      "saved_bytes": 178040,
+      "sha256": "a224f0b8705e97f6d732784da7d35e74ba73fce7bcd8ed9b35aa37b40ee90b05"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/a35068056735c111e2b3ffce17cfc82e5d5bf2b73635c3686c5a0d4b29564f2f/avatar-05.jpg",
+      "final_url": "https://oss.creativault.tech/landing/influx/a35068056735c111e2b3ffce17cfc82e5d5bf2b73635c3686c5a0d4b29564f2f/avatar-05.jpg",
+      "path": "assets/7ab5af977ffefbd3-avatar-05.jpg",
+      "content_type": "image/jpeg",
+      "source_bytes": 15681,
+      "source_sha256": "a35068056735c111e2b3ffce17cfc82e5d5bf2b73635c3686c5a0d4b29564f2f",
+      "modified": false,
+      "saved_bytes": 15681,
+      "sha256": "a35068056735c111e2b3ffce17cfc82e5d5bf2b73635c3686c5a0d4b29564f2f"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/a82480caa1bbb786adfbde6ad7a1b31511fa7419498c96979f48cadde457db47/workflow-photo-4.jpg",
+      "final_url": "https://oss.creativault.tech/landing/influx/a82480caa1bbb786adfbde6ad7a1b31511fa7419498c96979f48cadde457db47/workflow-photo-4.jpg",
+      "path": "assets/f3f3b49ba018e5e0-workflow-photo-4.jpg",
+      "content_type": "image/jpeg",
+      "source_bytes": 32432,
+      "source_sha256": "a82480caa1bbb786adfbde6ad7a1b31511fa7419498c96979f48cadde457db47",
+      "modified": false,
+      "saved_bytes": 32432,
+      "sha256": "a82480caa1bbb786adfbde6ad7a1b31511fa7419498c96979f48cadde457db47"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/adfac2c6e79def61e51117951c1d1ea119df8203162f23fe2749245fec15cd04/avatar-8.avif",
+      "final_url": "https://oss.creativault.tech/landing/influx/adfac2c6e79def61e51117951c1d1ea119df8203162f23fe2749245fec15cd04/avatar-8.avif",
+      "path": "assets/26013a0cd137a6ce-avatar-8.avif",
+      "content_type": "image/avif",
+      "source_bytes": 4551,
+      "source_sha256": "adfac2c6e79def61e51117951c1d1ea119df8203162f23fe2749245fec15cd04",
+      "modified": false,
+      "saved_bytes": 4551,
+      "sha256": "adfac2c6e79def61e51117951c1d1ea119df8203162f23fe2749245fec15cd04"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/b85372bd8183e4552ce6c2e43a41c178efd0a2e777b8a80c6433fb027dad6168/hero-03.webm",
+      "final_url": "https://oss.creativault.tech/landing/influx/b85372bd8183e4552ce6c2e43a41c178efd0a2e777b8a80c6433fb027dad6168/hero-03.webm",
+      "path": "assets/815a2fed640a1ea8-hero-03.webm",
+      "content_type": "video/webm",
+      "source_bytes": 4267263,
+      "source_sha256": "b85372bd8183e4552ce6c2e43a41c178efd0a2e777b8a80c6433fb027dad6168",
+      "modified": false,
+      "saved_bytes": 4267263,
+      "sha256": "b85372bd8183e4552ce6c2e43a41c178efd0a2e777b8a80c6433fb027dad6168"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/c72616aba0fbc073bc4434aa8966329e42e2a8149b4aa16c7b9577cc13843635/avatar-4-2.avif",
+      "final_url": "https://oss.creativault.tech/landing/influx/c72616aba0fbc073bc4434aa8966329e42e2a8149b4aa16c7b9577cc13843635/avatar-4-2.avif",
+      "path": "assets/a877672200338ca2-avatar-4-2.avif",
+      "content_type": "image/avif",
+      "source_bytes": 6766,
+      "source_sha256": "c72616aba0fbc073bc4434aa8966329e42e2a8149b4aa16c7b9577cc13843635",
+      "modified": false,
+      "saved_bytes": 6766,
+      "sha256": "c72616aba0fbc073bc4434aa8966329e42e2a8149b4aa16c7b9577cc13843635"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/cd19e70d84ccb18ac2d41a1516a2da8acb28e39f6ec28fd3ac6b83ab833a8741/workflow-photo-3.jpg",
+      "final_url": "https://oss.creativault.tech/landing/influx/cd19e70d84ccb18ac2d41a1516a2da8acb28e39f6ec28fd3ac6b83ab833a8741/workflow-photo-3.jpg",
+      "path": "assets/d22655718d55ce36-workflow-photo-3.jpg",
+      "content_type": "image/jpeg",
+      "source_bytes": 31049,
+      "source_sha256": "cd19e70d84ccb18ac2d41a1516a2da8acb28e39f6ec28fd3ac6b83ab833a8741",
+      "modified": false,
+      "saved_bytes": 31049,
+      "sha256": "cd19e70d84ccb18ac2d41a1516a2da8acb28e39f6ec28fd3ac6b83ab833a8741"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/dda18f4b1fa9d41768d2cab8bd8cd459c485701025a076f5a3e55653fd8f8119/workflow-photo-1.jpg",
+      "final_url": "https://oss.creativault.tech/landing/influx/dda18f4b1fa9d41768d2cab8bd8cd459c485701025a076f5a3e55653fd8f8119/workflow-photo-1.jpg",
+      "path": "assets/b598bd9cb9e1a78a-workflow-photo-1.jpg",
+      "content_type": "image/jpeg",
+      "source_bytes": 32677,
+      "source_sha256": "dda18f4b1fa9d41768d2cab8bd8cd459c485701025a076f5a3e55653fd8f8119",
+      "modified": false,
+      "saved_bytes": 32677,
+      "sha256": "dda18f4b1fa9d41768d2cab8bd8cd459c485701025a076f5a3e55653fd8f8119"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/de3075be440c71c3399184703e81b57cd54dc5163f0ad24e3115f57fb9cff59e/avatar-9.avif",
+      "final_url": "https://oss.creativault.tech/landing/influx/de3075be440c71c3399184703e81b57cd54dc5163f0ad24e3115f57fb9cff59e/avatar-9.avif",
+      "path": "assets/647cc756f29216de-avatar-9.avif",
+      "content_type": "image/avif",
+      "source_bytes": 5124,
+      "source_sha256": "de3075be440c71c3399184703e81b57cd54dc5163f0ad24e3115f57fb9cff59e",
+      "modified": false,
+      "saved_bytes": 5124,
+      "sha256": "de3075be440c71c3399184703e81b57cd54dc5163f0ad24e3115f57fb9cff59e"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/e360a25f0a9042ae3c71fa0d8c983d14b0fc9599ac7b9f191bd1fc3b908f010b/avatar-1.avif",
+      "final_url": "https://oss.creativault.tech/landing/influx/e360a25f0a9042ae3c71fa0d8c983d14b0fc9599ac7b9f191bd1fc3b908f010b/avatar-1.avif",
+      "path": "assets/0debddf5505b35cb-avatar-1.avif",
+      "content_type": "image/avif",
+      "source_bytes": 1452,
+      "source_sha256": "e360a25f0a9042ae3c71fa0d8c983d14b0fc9599ac7b9f191bd1fc3b908f010b",
+      "modified": false,
+      "saved_bytes": 1452,
+      "sha256": "e360a25f0a9042ae3c71fa0d8c983d14b0fc9599ac7b9f191bd1fc3b908f010b"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/ee882518a54b2fed6b12db69cf42e27c787371d7df83cf75f880730a2ed0b93c/hero-02.webm",
+      "final_url": "https://oss.creativault.tech/landing/influx/ee882518a54b2fed6b12db69cf42e27c787371d7df83cf75f880730a2ed0b93c/hero-02.webm",
+      "path": "assets/bf6b6f2be8c9a699-hero-02.webm",
+      "content_type": "video/webm",
+      "source_bytes": 1808411,
+      "source_sha256": "ee882518a54b2fed6b12db69cf42e27c787371d7df83cf75f880730a2ed0b93c",
+      "modified": false,
+      "saved_bytes": 1808411,
+      "sha256": "ee882518a54b2fed6b12db69cf42e27c787371d7df83cf75f880730a2ed0b93c"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/fbb668e48a2d9ee26ae8130a5dc21a2a9386266ac12ccc47bf52b272d8393eb6/logo.png",
+      "final_url": "https://oss.creativault.tech/landing/influx/fbb668e48a2d9ee26ae8130a5dc21a2a9386266ac12ccc47bf52b272d8393eb6/logo.png",
+      "path": "assets/48e76ad1e65ab657-logo.png",
+      "content_type": "image/png",
+      "source_bytes": 7124,
+      "source_sha256": "fbb668e48a2d9ee26ae8130a5dc21a2a9386266ac12ccc47bf52b272d8393eb6",
+      "modified": false,
+      "saved_bytes": 7124,
+      "sha256": "fbb668e48a2d9ee26ae8130a5dc21a2a9386266ac12ccc47bf52b272d8393eb6"
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/223df9cda17286c0a64e86e43a3b3b57ea1254c1b300e1357ddc962ae473c60d/about.mp4",
+      "final_url": "https://oss.creativault.tech/landing/influx/223df9cda17286c0a64e86e43a3b3b57ea1254c1b300e1357ddc962ae473c60d/about.mp4",
+      "path": "assets/about.mp4",
+      "saved_bytes": 1112031,
+      "sha256": "223df9cda17286c0a64e86e43a3b3b57ea1254c1b300e1357ddc962ae473c60d",
+      "modified": false
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/8a2ca01fac44e50a2b4ef7445e847a9f9907335bcd139785c9d9ea4ffb2dc8bd/about.webm",
+      "final_url": "https://oss.creativault.tech/landing/influx/8a2ca01fac44e50a2b4ef7445e847a9f9907335bcd139785c9d9ea4ffb2dc8bd/about.webm",
+      "path": "assets/about.webm",
+      "saved_bytes": 1183078,
+      "sha256": "8a2ca01fac44e50a2b4ef7445e847a9f9907335bcd139785c9d9ea4ffb2dc8bd",
+      "modified": false
+    },
+    {
+      "url": "https://oss.creativault.tech/landing/influx/fbebbb8a5562ff3b9a6d78dd53e4931a0f1804d29c8b5c7155240396fbca257f/favicon.png",
+      "final_url": "https://oss.creativault.tech/landing/influx/fbebbb8a5562ff3b9a6d78dd53e4931a0f1804d29c8b5c7155240396fbca257f/favicon.png",
+      "path": "assets/favicon.png",
+      "saved_bytes": 1399,
+      "sha256": "fbebbb8a5562ff3b9a6d78dd53e4931a0f1804d29c8b5c7155240396fbca257f",
+      "modified": false
+    }
+  ],
+  "failures": [],
+  "runtime_review": [
+    {
+      "page": "https://influxcreator.com/",
+      "kind": "script-dependency-review",
+      "url": "https://influxcreator.com/_next/static/chunks/0eki-1aismnmf.js"
+    },
+    {
+      "page": "https://influxcreator.com/",
+      "kind": "script-dependency-review",
+      "url": "https://influxcreator.com/_next/static/chunks/2amjyftbwnynm.js"
+    },
+    {
+      "page": "https://influxcreator.com/",
+      "kind": "script-dependency-review",
+      "url": "https://influxcreator.com/_next/static/chunks/2f20im2phdxyc.js"
+    },
+    {
+      "page": "https://influxcreator.com/",
+      "kind": "script-dependency-review",
+      "url": "https://influxcreator.com/_next/static/chunks/turbopack-077hmtqrhcoji.js"
+    },
+    {
+      "page": "https://influxcreator.com/",
+      "kind": "script-dependency-review",
+      "url": "https://influxcreator.com/_next/static/chunks/10slyxzudmbkl.js"
+    },
+    {
+      "page": "https://influxcreator.com/",
+      "kind": "script-dependency-review",
+      "url": "https://influxcreator.com/_next/static/chunks/456sln636ckpc.js"
+    },
+    {
+      "page": "https://influxcreator.com/",
+      "kind": "script-dependency-review",
+      "url": "https://influxcreator.com/_next/static/chunks/1ot9s48956r7x.js"
+    },
+    {
+      "page": "https://influxcreator.com/",
+      "kind": "script-dependency-review",
+      "url": "https://influxcreator.com/_next/static/chunks/3xvjfgr0jqvt0.js"
+    },
+    {
+      "page": "https://influxcreator.com/",
+      "kind": "script-dependency-review",
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-E2C78YTQ24"
+    },
+    {
+      "page": "https://influxcreator.com/",
+      "kind": "script-dependency-review",
+      "url": "https://influxcreator.com/_next/static/chunks/0cz1d0mv5g_q7.js"
+    },
+    {
+      "page": "https://influxcreator.com/",
+      "kind": "script-dependency-review",
+      "url": "https://influxcreator.com/_next/static/chunks/18nfzkx4m3p_i.js"
+    }
+  ],
+  "limits": {
+    "max_assets": 600,
+    "max_file_mb": 64,
+    "max_total_mb": 256
+  }
+}
